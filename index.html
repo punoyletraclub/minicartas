@@ -622,7 +622,13 @@ function viewWrite(id,b){
   </section>`;
   const prev=$('#prev'),ta=$('#w-text'),fr=$('#w-from');
   const draw=()=>{prev.className='letter p-'+s.paper;prev.style.color=s.ink;prev.querySelector('.to').textContent=t.to(b.name);prev.querySelector('.txt').textContent=ta.value||'…';prev.querySelector('.from').textContent=fr.value?'— '+fr.value:'';$('#w-count').textContent=ta.value.length+'/'+MAX};
-  for(const k of ['paper','ink','seal'])for(const btn of document.querySelectorAll('#g-'+k+' .opt'))btn.onclick=()=>{s[k]=btn.dataset.v;for(const x of document.querySelectorAll('#g-'+k+' .opt'))x.setAttribute('aria-pressed',x===btn);draw()};
+  const setOpt=(k,v)=>{s[k]=v;for(const x of document.querySelectorAll('#g-'+k+' .opt'))x.setAttribute('aria-pressed',x.dataset.v===v)};
+  // Que la carta siempre se lea: el papel Noche va con tinta blanca, y la tinta blanca solo con papel Noche.
+  const WHITE=TINTAS[5];
+  for(const k of ['paper','ink','seal'])for(const btn of document.querySelectorAll('#g-'+k+' .opt'))btn.onclick=()=>{const v=btn.dataset.v;setOpt(k,v);
+    if(k==='paper'&&(v==='noche')!==(s.ink===WHITE))setOpt('ink',v==='noche'?WHITE:TINTAS[0]);
+    if(k==='ink'&&(v===WHITE)!==(s.paper==='noche'))setOpt('paper',v===WHITE?'noche':'crema');
+    draw()};
   for(const c of document.querySelectorAll('.frases button'))c.onclick=()=>{const f=c.textContent.replace(/…$/,' ');if(ta.value.length+f.length<=MAX){ta.value=(ta.value?ta.value.trimEnd()+'\n':'')+f;ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length);draw()}};
   ta.oninput=draw;fr.oninput=draw;draw();
   $('#back').onclick=()=>viewBox(id);
