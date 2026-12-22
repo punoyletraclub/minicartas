@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mini cartas de Puño y Letra</title>
-<meta name="claude:search" content="Mini aplicación de escritura en seis idiomas: cada persona crea su cordel y lo comparte, y sus amigos le cuelgan mini cartas de hasta 400 caracteres que solo se abren en la fecha elegida: Nochevieja (por defecto), Reyes o una fecha propia como un cumpleaños. Se elige papel, tinta y lacre, y hay frases para empezar según la ocasión, como deseos y promesas de año nuevo. Estética de papel y letra manuscrita, como un tendedero de cartas o una cápsula del tiempo. Versión de demostración que guarda en el navegador.">
+<meta name="claude:search" content="Mini aplicación de escritura en seis idiomas: cada persona crea su cordel y lo comparte, y sus amigos le cuelgan mini cartas de hasta 400 caracteres que solo se abren en la fecha elegida: Nochevieja (por defecto), Reyes o una fecha propia como un cumpleaños. Se elige papel, tinta y lacre, y hay frases para empezar, como gracias, perdona y te quiero, o deseos según la ocasión, como deseos y promesas de año nuevo. Estética de papel y letra manuscrita, como un tendedero de cartas o una cápsula del tiempo. Versión de demostración que guarda en el navegador.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Caveat:wght@500;700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -103,7 +103,7 @@ textarea{font-family:Caveat,cursive;font-size:26px;line-height:1.25;min-height:1
 const T={
 es:{
  eLocked:'Demasiados intentos. Espera una hora y vuelve a probar.',eNet:'No hay conexión con el servidor. Inténtalo de nuevo en un momento.',eFull:'Este cordel ya está lleno.',eSlow:'Demasiadas cartas seguidas: espera un minuto.',
- lang:'Español',demo:'Mini cartas · versión de demostración',
+ lang:'Español',tag:'Palabras dichas en vida para alguien que te importa.',vidaL:'Palabras en vida',vida:['Gracias por…','Perdona por…','Te quiero porque…','Nunca te dije que…','Quiero que sepas que…'],vidaD:'Escritura Vital es también esto: decir hoy lo que importa, mientras la otra persona puede escucharlo.',demo:'Mini cartas · versión de demostración',
  h1:'Mini cartas de puño y letra',lead:'Crea tu cordel, compártelo y deja que tu gente te cuelgue mini cartas. Nadie puede leerlas hasta el día que elijas: ni siquiera tú.',
  create:'Crear mi cordel',yours:'Tus cordeles:',how:'Cómo funciona',
  steps:[['Creas tu cordel','Pones tu nombre y eliges cuándo se abren: Nochevieja, Reyes o la fecha que tú quieras, como tu cumpleaños.'],['Lo compartes','Subes el enlace a tus estados: «Cuélgame una mini carta».'],['Te escriben','Unas líneas, como mucho 400 caracteres. Eligen papel, tinta y lacre.'],['Las abres el día','Con tu código secreto, desde cualquier teléfono.']],
@@ -141,7 +141,7 @@ es:{
 },
 en:{
  eLocked:'Too many attempts. Wait an hour and try again.',eNet:'Can’t reach the server. Try again in a moment.',eFull:'This line is full.',eSlow:'Too many letters in a row: wait a minute.',
- lang:'English',demo:'Little letters · demo version',
+ lang:'English',tag:'Words said in life, for someone who matters to you.',vidaL:'Things worth saying now',vida:['Thank you for…','I’m sorry for…','I love you because…','I never told you that…','I want you to know that…'],vidaD:'Life writing is also this: saying what matters today, while the other person can still hear it.',demo:'Little letters · demo version',
  h1:'Little handwritten letters',lead:'Make your letter line, share it, and let your people hang little letters on it. Nobody can read them until the day you choose, not even you.',
  create:'Make my letter line',yours:'Your lines:',how:'How it works',
  steps:[['You make your line','Add your name and choose when the letters open: New Year’s Eve or any date you like, such as your birthday.'],['You share it','Post the link to your stories: “Hang a little letter on my line”.'],['They write to you','A few lines, 400 characters at most. They choose paper, ink and wax seal.'],['You open them on the day','With your secret code, from any phone.']],
@@ -178,7 +178,7 @@ en:{
 },
 fr:{
  eLocked:'Trop de tentatives. Attends une heure et réessaie.',eNet:'Impossible de joindre le serveur. Réessaie dans un instant.',eFull:'Ce fil est complet.',eSlow:'Trop de lettres d’affilée : attends une minute.',
- lang:'Français',demo:'Mini-lettres · version de démonstration',
+ lang:'Français',tag:'Des mots dits de son vivant, pour quelqu’un qui compte.',vidaL:'Ce qu’il faut dire tant qu’il est temps',vida:['Merci pour…','Pardon pour…','Je t’aime parce que…','Je ne t’ai jamais dit que…','Je veux que tu saches que…'],vidaD:'L’écriture de vie, c’est aussi ça : dire aujourd’hui ce qui compte, tant que l’autre peut l’entendre.',demo:'Mini-lettres · version de démonstration',
  h1:'Mini-lettres écrites à la main',lead:'Crée ton fil, partage-le et laisse tes proches y accrocher des mini-lettres. Personne ne peut les lire avant le jour que tu choisis, pas même toi.',
  create:'Créer mon fil',yours:'Tes fils :',how:'Comment ça marche',
  steps:[['Tu crées ton fil','Tu mets ton prénom et tu choisis quand les lettres s’ouvrent : la Saint-Sylvestre, l’Épiphanie ou la date de ton choix, comme ton anniversaire.'],['Tu le partages','Tu publies le lien dans tes stories : « Accroche-moi une mini-lettre ».'],['On t’écrit','Quelques lignes, 400 caractères maximum. On choisit le papier, l’encre et le sceau de cire.'],['Tu les ouvres le jour J','Avec ton code secret, depuis n’importe quel téléphone.']],
@@ -216,7 +216,7 @@ fr:{
 },
 de:{
  eLocked:'Zu viele Versuche. Warte eine Stunde und versuch es erneut.',eNet:'Der Server ist nicht erreichbar. Versuch es gleich noch einmal.',eFull:'Diese Leine ist voll.',eSlow:'Zu viele Briefe hintereinander: Warte eine Minute.',
- lang:'Deutsch',demo:'Kleine Briefe · Demoversion',
+ lang:'Deutsch',tag:'Worte, zu Lebzeiten gesagt, für jemanden, der dir wichtig ist.',vidaL:'Worte, solange es geht',vida:['Danke für…','Es tut mir leid, dass…','Ich hab dich lieb, weil…','Ich habe dir nie gesagt, dass…','Ich möchte, dass du weißt, dass…'],vidaD:'Auch das ist biografisches Schreiben: heute sagen, was zählt, solange der andere es noch hören kann.',demo:'Kleine Briefe · Demoversion',
  h1:'Kleine Briefe, von Hand geschrieben',lead:'Erstelle deine Briefleine, teile sie und lass deine Leute kleine Briefe daran hängen. Niemand kann sie vor dem Tag lesen, den du wählst, nicht einmal du.',
  create:'Meine Briefleine erstellen',yours:'Deine Leinen:',how:'So funktioniert’s',
  steps:[['Du erstellst deine Leine','Du gibst deinen Namen ein und wählst, wann die Briefe aufgehen: Silvester, Heilige Drei Könige oder ein Datum deiner Wahl, zum Beispiel dein Geburtstag.'],['Du teilst sie','Du postest den Link in deinem Status: „Häng mir einen kleinen Brief an die Leine“.'],['Sie schreiben dir','Ein paar Zeilen, höchstens 400 Zeichen. Sie wählen Papier, Tinte und Siegel.'],['Du öffnest sie am Tag','Mit deinem geheimen Code, von jedem Handy aus.']],
@@ -254,7 +254,7 @@ de:{
 },
 it:{
  eLocked:'Troppi tentativi. Aspetta un’ora e riprova.',eNet:'Impossibile raggiungere il server. Riprova tra un momento.',eFull:'Questo filo è pieno.',eSlow:'Troppe lettere di seguito: aspetta un minuto.',
- lang:'Italiano',demo:'Mini lettere · versione dimostrativa',
+ lang:'Italiano',tag:'Parole dette in vita per qualcuno che ti sta a cuore.',vidaL:'Parole da dire finché si può',vida:['Grazie per…','Scusa per…','Ti voglio bene perché…','Non ti ho mai detto che…','Voglio che tu sappia che…'],vidaD:'La scrittura autobiografica è anche questo: dire oggi ciò che conta, finché l’altra persona può ascoltarlo.',demo:'Mini lettere · versione dimostrativa',
  h1:'Mini lettere scritte a mano',lead:'Crea il tuo filo, condividilo e lascia che le persone care ci appendano mini lettere. Nessuno può leggerle prima del giorno che scegli, nemmeno tu.',
  create:'Crea il mio filo',yours:'I tuoi fili:',how:'Come funziona',
  steps:[['Crei il tuo filo','Scrivi il tuo nome e scegli quando si aprono le lettere: San Silvestro, l’Epifania o la data che vuoi, come il tuo compleanno.'],['Lo condividi','Pubblichi il link nelle tue storie: «Appendimi una mini lettera».'],['Ti scrivono','Poche righe, al massimo 400 caratteri. Scelgono carta, inchiostro e sigillo di ceralacca.'],['Le apri quel giorno','Con il tuo codice segreto, da qualsiasi telefono.']],
@@ -292,7 +292,7 @@ it:{
 },
 ru:{
  eLocked:'Слишком много попыток. Подожди час и попробуй снова.',eNet:'Нет связи с сервером. Попробуй ещё раз через минуту.',eFull:'Эта верёвочка уже заполнена.',eSlow:'Слишком много писем подряд: подожди минуту.',
- lang:'Русский',demo:'Мини-письма · демоверсия',
+ lang:'Русский',tag:'Слова, сказанные при жизни, для того, кто тебе дорог.',vidaL:'Слова, пока не поздно',vida:['Спасибо за…','Прости меня за…','Я люблю тебя, потому что…','Я никогда не говорил(а) тебе, что…','Хочу, чтобы ты знал(а), что…'],vidaD:'Биографическое письмо — это ещё и умение сказать важное сегодня, пока другой человек может это услышать.',demo:'Мини-письма · демоверсия',
  h1:'Мини-письма от руки',lead:'Создай свою верёвочку для писем, поделись ею, и пусть близкие вешают на неё мини-письма. Никто не сможет прочитать их до выбранного тобой дня — даже ты.',
  create:'Создать мою верёвочку',yours:'Твои верёвочки:',how:'Как это работает',
  steps:[['Ты создаёшь верёвочку','Пишешь своё имя и выбираешь, когда откроются письма: в Новый год, на Рождество или в любой другой день, например в день рождения.'],['Делишься ею','Публикуешь ссылку в сторис: «Повесь мне мини-письмо».'],['Тебе пишут','Несколько строк, не больше 400 символов. Можно выбрать бумагу, чернила и сургуч.'],['Открываешь в тот день','С помощью секретного кода, с любого телефона.']],
@@ -445,7 +445,7 @@ async function route(){
 function viewHome(){
   const mis=Object.keys(mem.owned).filter(id=>REMOTE?(mem.info||{})[id]:mem.boxes[id]);
   app.innerHTML=`
-  <section class="hero"><h1>${t.h1}</h1><p>${t.lead}</p></section>
+  <section class="hero"><h1>${t.h1}</h1><p class="hand" style="color:var(--acc);font-size:clamp(26px,4.5vw,34px)">${t.tag}</p><p>${t.lead}</p></section>
   ${cordel(fakeCards(innerWidth<600?4:6))}
   <div class="row" style="margin-top:10px">
     <button class="btn" id="crear" type="button">${t.create}</button>
@@ -563,7 +563,7 @@ async function viewBox(id){
 /* ---------- escribir ---------- */
 function viewWrite(id,b){
   const s={paper:'crema',ink:TINTAS[0],seal:LACRES[0]};
-  const frases=t.fr[b.occ]||t.fr.any;
+  const frases=(t.fr[b.occ]||t.fr.any).filter(f=>!t.vida.includes(f));
   const group=(key,vals,names,round)=>`<div class="opts" role="group" aria-label="${names===t.papers?t.paper:names===t.inks?t.ink:t.seal}" id="g-${key}">${vals.map((v,i)=>`<button type="button" class="opt" data-v="${v}" aria-pressed="${s[key]===v}"><span class="sw ${round?'round':''} ${key==='paper'?'p-'+v:''}" style="${key==='paper'?'':'background:'+v}"></span>${names[i]}</button>`).join('')}</div>`;
   const n=esc(b.name),w=esc(cuando(b));
   app.innerHTML=`
@@ -576,7 +576,10 @@ function viewWrite(id,b){
         <label class="l">${t.ink}</label>${group('ink',TINTAS,t.inks,true)}
         <label class="l">${t.seal}</label>${group('seal',LACRES,t.seals,true)}
         <label class="l">${t.start}</label>
-        <div class="chips" id="frases">${frases.map(f=>`<button type="button">${esc(f)}</button>`).join('')}</div>
+        <p class="sub" style="margin:0 0 6px">${t.vidaL}</p>
+        <div class="chips frases">${t.vida.map(f=>`<button type="button">${esc(f)}</button>`).join('')}</div>
+        <p class="sub" style="margin:12px 0 6px">${b.occ!=='any'?t.occ[b.occ]:esc(b.ev)}</p>
+        <div class="chips frases" id="frases">${frases.map(f=>`<button type="button">${esc(f)}</button>`).join('')}</div>
         <label class="l" for="w-text">${t.letter} <span class="count" id="w-count">0/${MAX}</span></label>
         <textarea id="w-text" maxlength="${MAX}" placeholder="${esc(t.wph(b.name))}"></textarea>
         <label class="l" for="w-from">${t.sign}</label>
@@ -590,7 +593,7 @@ function viewWrite(id,b){
   const prev=$('#prev'),ta=$('#w-text'),fr=$('#w-from');
   const draw=()=>{prev.className='letter p-'+s.paper;prev.style.color=s.ink;prev.querySelector('.to').textContent=t.to(b.name);prev.querySelector('.txt').textContent=ta.value||'…';prev.querySelector('.from').textContent=fr.value?'— '+fr.value:'';$('#w-count').textContent=ta.value.length+'/'+MAX};
   for(const k of ['paper','ink','seal'])for(const btn of document.querySelectorAll('#g-'+k+' .opt'))btn.onclick=()=>{s[k]=btn.dataset.v;for(const x of document.querySelectorAll('#g-'+k+' .opt'))x.setAttribute('aria-pressed',x===btn);draw()};
-  for(const c of document.querySelectorAll('#frases button'))c.onclick=()=>{const f=c.textContent.replace(/…$/,' ');if(ta.value.length+f.length<=MAX){ta.value=(ta.value?ta.value.trimEnd()+'\n':'')+f;ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length);draw()}};
+  for(const c of document.querySelectorAll('.frases button'))c.onclick=()=>{const f=c.textContent.replace(/…$/,' ');if(ta.value.length+f.length<=MAX){ta.value=(ta.value?ta.value.trimEnd()+'\n':'')+f;ta.focus();ta.setSelectionRange(ta.value.length,ta.value.length);draw()}};
   ta.oninput=draw;fr.oninput=draw;draw();
   $('#back').onclick=()=>viewBox(id);
   $('#fw').onsubmit=async e=>{
@@ -613,6 +616,7 @@ function viewThanks(id,b){
     <p class="sub">${esc(t.thSub(cuando(b)))}</p>
     <div id="don" class="share" style="text-align:left">
       <p><b>${t.donQ}</b></p>
+      <p>${t.vidaD}</p>
       <p>${t.donTxt}</p>
       <div class="row">${DONAR_URL?`<a class="btn" href="${esc(DONAR_URL)}" target="_blank" rel="noopener">${t.donBtn}</a>`:`<span class="btn" aria-disabled="true" style="opacity:.6">${t.donBtn}</span>`}<button class="btn ghost" id="nodon" type="button">${t.notNow}</button></div>
       ${DONAR_URL?'':`<p class="note" style="margin-top:8px">${t.donDemo}</p>`}
