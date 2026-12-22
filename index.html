@@ -364,7 +364,7 @@ load();
 
 /* ---------- idioma ---------- */
 let L=mem.lang;
-if(!LANGS.includes(L)){const n=(navigator.language||'es').slice(0,2).toLowerCase();L=LANGS.includes(n)?n:'es'}
+if(!LANGS.includes(L)){const ns=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'es']).map(x=>String(x).slice(0,2).toLowerCase());L=ns.find(n=>LANGS.includes(n))||(['pt','ca','gl','eu'].includes(ns[0])?'es':'en')}
 let t=T[L];
 const sel=$('#lang');
 sel.innerHTML=LANGS.map(k=>`<option value="${k}"${k===L?' selected':''}>${T[k].lang}</option>`).join('');
