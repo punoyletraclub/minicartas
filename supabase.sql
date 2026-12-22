@@ -17,7 +17,7 @@ create table if not exists public.boxes (
   name          text not null check (char_length(name) between 1 and 40),
   open_date     date not null,
   tz            text not null default 'Europe/Madrid',
-  occ           text not null default 'any' check (occ in ('nye','epi','any')),
+  occ           text not null default 'any' check (occ in ('nye','epi','xmas','any')),
   ev            text not null default '' check (char_length(ev) <= 40),
   lang          text not null default 'es' check (lang in ('es','en','fr','de','it','ru')),
   code_hash     text not null,
@@ -25,6 +25,10 @@ create table if not exists public.boxes (
   fail_window   timestamptz,
   created_at    timestamptz not null default now()
 );
+
+-- Ocasiones permitidas (se actualiza también en bases ya creadas).
+alter table public.boxes drop constraint if exists boxes_occ_check;
+alter table public.boxes add constraint boxes_occ_check check (occ in ('nye','epi','xmas','any'));
 
 create table if not exists public.letters (
   id          uuid primary key default gen_random_uuid(),

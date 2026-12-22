@@ -107,7 +107,7 @@ es:{
  lang:'Español',keep:'Guarda las que quieras conservar (una captura vale): las cartas se borran solas 90 días después de la fecha de apertura.',priv:'Privacidad',tag:'Palabras vivas para alguien que te importa.',vidaL:'Palabras en vida',vida:['Gracias por…','Perdón por…','Hay algo que nunca te he contado…','Te quiero porque…'],vidaH:'No hace falta decirlas todas: elige la que tengas pendiente.',vidaD:'Escritura Vital es también esto: decir hoy lo que importa, mientras la otra persona puede escucharlo.',demo:'Mini cartas · versión de demostración',
  h1:'Mini cartas de puño y letra',lead:'Crea tu cordel, compártelo y deja que tu gente te cuelgue mini cartas. Nadie puede leerlas hasta el día que elijas: ni siquiera tú.',
  create:'Crear mi cordel',yours:'Tus cordeles:',how:'Cómo funciona',
- steps:[['Creas tu cordel','Pones tu nombre y eliges cuándo se abren: Nochevieja, Reyes o la fecha que tú quieras, como tu cumpleaños.'],['Lo compartes','Subes el enlace a tus estados: «Cuélgame una mini carta».'],['Te escriben','Unas líneas, como mucho 400 caracteres. Eligen papel, tinta y lacre.'],['Las abres el día','Con tu código secreto, desde cualquier teléfono.']],
+ steps:[['Creas tu cordel','Pones tu nombre y eliges cuándo se abren: Navidad, Nochevieja, Reyes o la fecha que tú quieras, como tu cumpleaños.'],['Lo compartes','Subes el enlace a tus estados: «Cuélgame una mini carta».'],['Te escriben','Unas líneas, como mucho 400 caracteres. Eligen papel, tinta y lacre.'],['Las abres el día','Con tu código secreto, desde cualquier teléfono.']],
  cT:'Tu cordel',cSub:'Tus amigos verán cuántas cartas tienes, pero solo tú podrás leerlas, y solo a partir del día que elijas.',
  name:'Tu nombre',nameph:'Como te llama tu gente',when:'¿Cuándo se abren?',other:'Otra fecha',otherSub:'Cumpleaños, aniversario…',
  date:'Fecha de apertura',ev:'¿Qué celebras ese día?',opt:'opcional',evph:'Mi cumpleaños, mi boda, un año sin fumar…',
@@ -134,8 +134,9 @@ es:{
  lT:n=>`Tus mini cartas, ${n}`,lN:n=>n===1?'Una persona te ha escrito.':`${n} personas te han escrito.`,noL:'Esta vez nadie ha colgado una carta. La próxima, más.',backBox:'Volver al cordel',
  dNote:'Demostración. Todo se guarda solo en este navegador.',dSim:d=>`Simulando que es ${d}.`,dSample:'Añadir 3 cartas de ejemplo',dGuest:'Verlo como invitado',dDate:'Simular que ya es el día',dReal:'Volver a la fecha real',dReset:'Borrar todo',
  on:d=>'el '+d,
- occ:{nye:'Nochevieja',epi:'Reyes'},
- fr:{nye:['Este año que empieza te deseo…','Prometo que este año…','De este año me quedo con…','Brindo por…','Gracias por acompañarme en…','Lo que dejo atrás contigo es…','El año que viene quiero que hagamos…'],
+ occ:{nye:'Nochevieja',xmas:'Navidad',epi:'Reyes'},
+ fr:{xmas:['Esta Navidad te regalo…','Lo que más agradezco de ti es…','Me acuerdo de aquella Navidad en que…','Si pudiera, te regalaría…','Brindo por…'],
+     nye:['Este año que empieza te deseo…','Prometo que este año…','De este año me quedo con…','Brindo por…','Gracias por acompañarme en…','Lo que dejo atrás contigo es…','El año que viene quiero que hagamos…'],
      epi:['Si pudiera traerte un regalo sería…','Te deseo que…','Me acuerdo de cuando…','Gracias por…'],
      any:['Me acuerdo de cuando…','Gracias por…','Lo que más admiro de ti es…','Te deseo que…','Ojalá…']},
  samples:[['Marta','De este año me quedo con aquella noche en la que nos perdimos y acabamos cenando en una gasolinera. Brindo por perdernos más.'],['Papá','Prometo que este año te llamaré más a menudo. Y nunca te dije que guardo todas tus redacciones del colegio.'],['Iván','Gracias por escucharme en marzo sin decirme qué tenía que hacer.']]
@@ -145,7 +146,7 @@ en:{
  lang:'English',keep:'Keep the ones you want (a screenshot will do): letters are deleted automatically 90 days after the opening date.',priv:'Privacy',tag:'Living words, for someone who matters to you.',vidaL:'Things worth saying now',vida:['Thank you for…','I’m sorry for…','There’s something I’ve never told you…','I love you because…'],vidaH:'You don’t have to say them all: pick the one still pending.',vidaD:'Life writing is also this: saying what matters today, while the other person can still hear it.',demo:'Little letters · demo version',
  h1:'Little handwritten letters',lead:'Make your letter line, share it, and let your people hang little letters on it. Nobody can read them until the day you choose, not even you.',
  create:'Make my letter line',yours:'Your lines:',how:'How it works',
- steps:[['You make your line','Add your name and choose when the letters open: New Year’s Eve or any date you like, such as your birthday.'],['You share it','Post the link to your stories: “Hang a little letter on my line”.'],['They write to you','A few lines, 400 characters at most. They choose paper, ink and wax seal.'],['You open them on the day','With your secret code, from any phone.']],
+ steps:[['You make your line','Add your name and choose when the letters open: Christmas, New Year’s Eve or any date you like, such as your birthday.'],['You share it','Post the link to your stories: “Hang a little letter on my line”.'],['They write to you','A few lines, 400 characters at most. They choose paper, ink and wax seal.'],['You open them on the day','With your secret code, from any phone.']],
  cT:'Your letter line',cSub:'Your friends will see how many letters you have, but only you can read them, and only from the day you choose.',
  name:'Your name',nameph:'What your people call you',when:'When do they open?',other:'Another date',otherSub:'Birthday, anniversary…',
  date:'Opening date',ev:'What are you celebrating that day?',opt:'optional',evph:'My birthday, my wedding, one year smoke-free…',
@@ -172,8 +173,9 @@ en:{
  lT:n=>`Your little letters, ${n}`,lN:n=>n===1?'One person wrote to you.':`${n} people wrote to you.`,noL:'Nobody hung a letter this time. More next time.',backBox:'Back to the line',
  dNote:'Demo. Everything is saved only in this browser.',dSim:d=>`Pretending it’s ${d}.`,dSample:'Add 3 sample letters',dGuest:'View as a guest',dDate:'Pretend it’s the day',dReal:'Back to the real date',dReset:'Delete everything',
  on:d=>'on '+d,
- occ:{nye:'New Year’s Eve'},
- fr:{nye:['In the year ahead I wish you…','This year I promise…','What I keep from this year is…','Here’s to…','Thank you for being with me when…','Next year I want us to…'],
+ occ:{nye:'New Year’s Eve',xmas:'Christmas',epi:'Epiphany'},
+ fr:{xmas:['This Christmas I give you…','What I’m most grateful for about you is…','I remember that Christmas when…','If I could, I’d give you…','Here’s to…'],
+     nye:['In the year ahead I wish you…','This year I promise…','What I keep from this year is…','Here’s to…','Thank you for being with me when…','Next year I want us to…'],
      any:['I remember when…','Thank you for…','What I admire most about you is…','I wish you…','I hope…']},
  samples:[['Martha','What I keep from this year is the night we got lost and ended up having dinner at a petrol station. Here’s to getting lost more often.'],['Dad','This year I promise to call you more often. And I never told you I kept all your school essays.'],['Sam','Thank you for listening to me in March without telling me what to do.']]
 },
@@ -182,7 +184,7 @@ fr:{
  lang:'Français',keep:'Garde celles que tu veux conserver (une capture suffit) : les lettres s’effacent automatiquement 90 jours après la date d’ouverture.',priv:'Confidentialité',tag:'Des mots vivants, pour quelqu’un qui compte.',vidaL:'Ce qu’il faut dire tant qu’il est temps',vida:['Merci pour…','Pardon pour…','Il y a une chose que je ne t’ai jamais dite…','Je t’aime parce que…'],vidaH:'Inutile de toutes les dire : choisis celle qui est encore en suspens.',vidaD:'L’écriture de vie, c’est aussi ça : dire aujourd’hui ce qui compte, tant que l’autre peut l’entendre.',demo:'Mini-lettres · version de démonstration',
  h1:'Mini-lettres écrites à la main',lead:'Crée ton fil, partage-le et laisse tes proches y accrocher des mini-lettres. Personne ne peut les lire avant le jour que tu choisis, pas même toi.',
  create:'Créer mon fil',yours:'Tes fils :',how:'Comment ça marche',
- steps:[['Tu crées ton fil','Tu mets ton prénom et tu choisis quand les lettres s’ouvrent : la Saint-Sylvestre, l’Épiphanie ou la date de ton choix, comme ton anniversaire.'],['Tu le partages','Tu publies le lien dans tes stories : « Accroche-moi une mini-lettre ».'],['On t’écrit','Quelques lignes, 400 caractères maximum. On choisit le papier, l’encre et le sceau de cire.'],['Tu les ouvres le jour J','Avec ton code secret, depuis n’importe quel téléphone.']],
+ steps:[['Tu crées ton fil','Tu mets ton prénom et tu choisis quand les lettres s’ouvrent : Noël, la Saint-Sylvestre, l’Épiphanie ou la date de ton choix, comme ton anniversaire.'],['Tu le partages','Tu publies le lien dans tes stories : « Accroche-moi une mini-lettre ».'],['On t’écrit','Quelques lignes, 400 caractères maximum. On choisit le papier, l’encre et le sceau de cire.'],['Tu les ouvres le jour J','Avec ton code secret, depuis n’importe quel téléphone.']],
  cT:'Ton fil',cSub:'Tes amis verront combien de lettres tu as, mais elles ne pourront être lues que par toi, et seulement à partir du jour choisi.',
  name:'Ton prénom',nameph:'Comme tes proches t’appellent',when:'Quand s’ouvrent-elles ?',other:'Une autre date',otherSub:'Anniversaire, fête…',
  date:'Date d’ouverture',ev:'Que fêtes-tu ce jour-là ?',opt:'facultatif',evph:'Mon anniversaire, mon mariage, un an sans fumer…',
@@ -209,8 +211,9 @@ fr:{
  lT:n=>`Tes mini-lettres, ${n}`,lN:n=>n===1?'Une personne t’a écrit.':`${n} personnes t’ont écrit.`,noL:'Personne n’a accroché de lettre cette fois. Ce sera pour la prochaine.',backBox:'Retour au fil',
  dNote:'Démonstration. Tout est enregistré uniquement dans ce navigateur.',dSim:d=>`On fait comme si on était le ${d}.`,dSample:'Ajouter 3 lettres d’exemple',dGuest:'Voir en invité',dDate:'Faire comme si c’était le jour J',dReal:'Revenir à la vraie date',dReset:'Tout effacer',
  on:d=>'le '+d,
- occ:{nye:'Saint-Sylvestre',epi:'Épiphanie'},
- fr:{nye:['Pour l’année qui commence, je te souhaite…','Cette année, je te promets…','De cette année, je garde…','Je lève mon verre à…','Merci d’avoir été là quand…','L’année prochaine, j’aimerais qu’on…'],
+ occ:{nye:'Saint-Sylvestre',xmas:'Noël',epi:'Épiphanie'},
+ fr:{xmas:['Pour Noël, je t’offre…','Ce que j’apprécie le plus chez toi, c’est…','Je me souviens de ce Noël où…','Si je pouvais, je t’offrirais…','Je lève mon verre à…'],
+     nye:['Pour l’année qui commence, je te souhaite…','Cette année, je te promets…','De cette année, je garde…','Je lève mon verre à…','Merci d’avoir été là quand…','L’année prochaine, j’aimerais qu’on…'],
      epi:['Si je pouvais t’offrir un cadeau, ce serait…','Je te souhaite…','Je me souviens du jour où…','Merci pour…'],
      any:['Je me souviens du jour où…','Merci pour…','Ce que j’admire le plus chez toi, c’est…','Je te souhaite…','J’espère que…']},
  samples:[['Marthe','De cette année, je garde la soirée où on s’est perdus et où on a fini par dîner dans une station-service. À nos prochains détours.'],['Papa','Cette année, je te promets de t’appeler plus souvent. Et je ne t’ai jamais dit que je garde toutes tes rédactions d’école.'],['Hugo','Merci de m’avoir écouté en mars sans me dire quoi faire.']]
@@ -220,7 +223,7 @@ de:{
  lang:'Deutsch',keep:'Bewahre auf, was du behalten möchtest (ein Screenshot reicht): Die Briefe werden 90 Tage nach dem Öffnungsdatum automatisch gelöscht.',priv:'Datenschutz',tag:'Lebendige Worte für jemanden, der dir wichtig ist.',vidaL:'Worte, solange es geht',vida:['Danke für…','Es tut mir leid, dass…','Es gibt etwas, das ich dir nie erzählt habe…','Ich hab dich lieb, weil…'],vidaH:'Du musst nicht alle sagen: Nimm den Satz, der bei dir noch offen ist.',vidaD:'Auch das ist biografisches Schreiben: heute sagen, was zählt, solange der andere es noch hören kann.',demo:'Kleine Briefe · Demoversion',
  h1:'Kleine Briefe, von Hand geschrieben',lead:'Erstelle deine Briefleine, teile sie und lass deine Leute kleine Briefe daran hängen. Niemand kann sie vor dem Tag lesen, den du wählst, nicht einmal du.',
  create:'Meine Briefleine erstellen',yours:'Deine Leinen:',how:'So funktioniert’s',
- steps:[['Du erstellst deine Leine','Du gibst deinen Namen ein und wählst, wann die Briefe geöffnet werden: Silvester, Heilige Drei Könige oder ein Datum deiner Wahl, zum Beispiel dein Geburtstag.'],['Du teilst sie','Du postest den Link in deiner Story: „Häng mir einen kleinen Brief an die Leine“.'],['Sie schreiben dir','Ein paar Zeilen, höchstens 400 Zeichen. Sie wählen Papier, Tinte und Siegel.'],['Du öffnest sie am Tag','Mit deinem geheimen Code, von jedem Handy aus.']],
+ steps:[['Du erstellst deine Leine','Du gibst deinen Namen ein und wählst, wann die Briefe geöffnet werden: Weihnachten, Silvester, Heilige Drei Könige oder ein Datum deiner Wahl, zum Beispiel dein Geburtstag.'],['Du teilst sie','Du postest den Link in deiner Story: „Häng mir einen kleinen Brief an die Leine“.'],['Sie schreiben dir','Ein paar Zeilen, höchstens 400 Zeichen. Sie wählen Papier, Tinte und Siegel.'],['Du öffnest sie am Tag','Mit deinem geheimen Code, von jedem Handy aus.']],
  cT:'Deine Briefleine',cSub:'Deine Freunde sehen, wie viele Briefe du hast, aber nur du kannst sie lesen, und erst ab dem Tag, den du wählst.',
  name:'Dein Name',nameph:'Wie deine Leute dich nennen',when:'Wann werden sie geöffnet?',other:'Anderes Datum',otherSub:'Geburtstag, Jahrestag…',
  date:'Öffnungsdatum',ev:'Was feierst du an diesem Tag?',opt:'optional',evph:'Mein Geburtstag, meine Hochzeit, ein Jahr rauchfrei…',
@@ -247,8 +250,9 @@ de:{
  lT:n=>`Deine kleinen Briefe, ${n}`,lN:n=>n===1?'Eine Person hat dir geschrieben.':`${n} Personen haben dir geschrieben.`,noL:'Diesmal hat niemand einen Brief aufgehängt. Vielleicht beim nächsten Mal.',backBox:'Zurück zur Leine',
  dNote:'Demo. Alles wird nur in diesem Browser gespeichert.',dSim:d=>`Wir tun so, als wäre der ${d}.`,dSample:'3 Beispielbriefe hinzufügen',dGuest:'Als Gast ansehen',dDate:'So tun, als wäre der Tag da',dReal:'Zurück zum echten Datum',dReset:'Alles löschen',
  on:d=>'am '+d,
- occ:{nye:'Silvester',epi:'Heilige Drei Könige'},
- fr:{nye:['Für das neue Jahr wünsche ich dir…','Dieses Jahr verspreche ich dir…','Von diesem Jahr behalte ich…','Ich stoße an auf…','Danke, dass du da warst, als…','Nächstes Jahr möchte ich, dass wir…'],
+ occ:{nye:'Silvester',xmas:'Weihnachten',epi:'Heilige Drei Könige'},
+ fr:{xmas:['Zu Weihnachten schenke ich dir…','Wofür ich dir am meisten danke, ist…','Ich erinnere mich an das Weihnachten, als…','Wenn ich könnte, würde ich dir schenken…','Ich stoße an auf…'],
+     nye:['Für das neue Jahr wünsche ich dir…','Dieses Jahr verspreche ich dir…','Von diesem Jahr behalte ich…','Ich stoße an auf…','Danke, dass du da warst, als…','Nächstes Jahr möchte ich, dass wir…'],
      epi:['Wenn ich dir ein Geschenk bringen könnte, wäre es…','Ich wünsche dir…','Ich erinnere mich, als…','Danke für…'],
      any:['Ich erinnere mich, als…','Danke für…','Was ich an dir am meisten bewundere, ist…','Ich wünsche dir…','Ich hoffe…']},
  samples:[['Marta','Von diesem Jahr behalte ich den Abend, an dem wir uns verfahren und an einer Tankstelle gegessen haben. Auf mehr Umwege!'],['Papa','Dieses Jahr verspreche ich, dich öfter anzurufen. Und ich habe dir nie gesagt, dass ich alle deine Schulaufsätze aufbewahre.'],['Jonas','Danke, dass du mir im März zugehört hast, ohne mir zu sagen, was ich tun soll.']]
@@ -258,7 +262,7 @@ it:{
  lang:'Italiano',keep:'Conserva quelle che vuoi tenere (basta uno screenshot): le lettere si cancellano da sole 90 giorni dopo la data di apertura.',priv:'Privacy',tag:'Parole vive, per qualcuno che ti sta a cuore.',vidaL:'Parole da dire finché si può',vida:['Grazie per…','Scusa per…','C’è una cosa che non ti ho mai detto…','Ti voglio bene perché…'],vidaH:'Non serve dirle tutte: scegli quella che hai ancora in sospeso.',vidaD:'La scrittura autobiografica è anche questo: dire oggi ciò che conta, finché l’altra persona può ascoltarlo.',demo:'Mini lettere · versione dimostrativa',
  h1:'Mini lettere scritte a mano',lead:'Crea il tuo filo, condividilo e lascia che le persone care ci appendano mini lettere. Nessuno può leggerle prima del giorno che scegli, nemmeno tu.',
  create:'Crea il mio filo',yours:'I tuoi fili:',how:'Come funziona',
- steps:[['Crei il tuo filo','Scrivi il tuo nome e scegli quando si aprono le lettere: San Silvestro, l’Epifania o la data che vuoi, come il tuo compleanno.'],['Lo condividi','Pubblichi il link nelle tue storie: «Appendimi una mini lettera».'],['Ti scrivono','Poche righe, al massimo 400 caratteri. Scelgono carta, inchiostro e sigillo di ceralacca.'],['Le apri quel giorno','Con il tuo codice segreto, da qualsiasi telefono.']],
+ steps:[['Crei il tuo filo','Scrivi il tuo nome e scegli quando si aprono le lettere: Natale, San Silvestro, l’Epifania o la data che vuoi, come il tuo compleanno.'],['Lo condividi','Pubblichi il link nelle tue storie: «Appendimi una mini lettera».'],['Ti scrivono','Poche righe, al massimo 400 caratteri. Scelgono carta, inchiostro e sigillo di ceralacca.'],['Le apri quel giorno','Con il tuo codice segreto, da qualsiasi telefono.']],
  cT:'Il tuo filo',cSub:'I tuoi amici vedranno quante lettere hai, ma solo tu potrai leggerle, e solo dal giorno che scegli.',
  name:'Il tuo nome',nameph:'Come ti chiamano i tuoi',when:'Quando si aprono?',other:'Un’altra data',otherSub:'Compleanno, anniversario…',
  date:'Data di apertura',ev:'Cosa festeggi quel giorno?',opt:'facoltativo',evph:'Il mio compleanno, il mio matrimonio, un anno senza fumare…',
@@ -285,8 +289,9 @@ it:{
  lT:n=>`Le tue mini lettere, ${n}`,lN:n=>n===1?'Una persona ti ha scritto.':`${n} persone ti hanno scritto.`,noL:'Questa volta nessuno ha appeso una lettera. Sarà per la prossima.',backBox:'Torna al filo',
  dNote:'Dimostrazione. Tutto viene salvato solo in questo browser.',dSim:d=>`Facciamo finta che sia il ${d}.`,dSample:'Aggiungi 3 lettere di esempio',dGuest:'Guarda come ospite',dDate:'Fai finta che sia il giorno',dReal:'Torna alla data reale',dReset:'Cancella tutto',
  on:d=>'il '+d,
- occ:{nye:'San Silvestro',epi:'Epifania'},
- fr:{nye:['Per l’anno che inizia ti auguro…','Quest’anno ti prometto…','Di quest’anno porto con me…','Brindo a…','Grazie perché c’eri quando…','L’anno prossimo vorrei che noi…'],
+ occ:{nye:'San Silvestro',xmas:'Natale',epi:'Epifania'},
+ fr:{xmas:['Per Natale ti regalo…','Ciò che apprezzo di più in te è…','Mi ricordo di quel Natale in cui…','Se potessi, ti regalerei…','Brindo a…'],
+     nye:['Per l’anno che inizia ti auguro…','Quest’anno ti prometto…','Di quest’anno porto con me…','Brindo a…','Grazie perché c’eri quando…','L’anno prossimo vorrei che noi…'],
      epi:['Se potessi portarti un regalo sarebbe…','Ti auguro…','Mi ricordo di quando…','Grazie per…'],
      any:['Mi ricordo di quando…','Grazie per…','Quello che ammiro di più in te è…','Ti auguro…','Spero che…']},
  samples:[['Marta','Di quest’anno porto con me la sera in cui ci siamo persi e abbiamo cenato in un autogrill. Brindo a perderci più spesso.'],['Papà','Quest’anno ti prometto di chiamarti più spesso. E non ti ho mai detto che conservo tutti i tuoi temi di scuola.'],['Luca','Grazie per avermi ascoltato a marzo senza dirmi cosa dovevo fare.']]
@@ -323,8 +328,9 @@ ru:{
  lT:n=>`Твои мини-письма, ${n}`,lN:n=>n===1?'Тебе написал один человек.':`Тебе написали: ${n}.`,noL:'В этот раз никто не повесил письмо. В следующий раз будет больше.',backBox:'Вернуться к верёвочке',
  dNote:'Демо. Всё сохраняется только в этом браузере.',dSim:d=>`Представим, что сегодня ${d}.`,dSample:'Добавить 3 письма-примера',dGuest:'Посмотреть как гость',dDate:'Представить, что день настал',dReal:'Вернуться к реальной дате',dReset:'Удалить всё',
  on:d=>d,
- occ:{nye:'Новый год',epi:'Рождество'},
- fr:{nye:['В новом году я желаю тебе…','В этом году я обещаю…','Из этого года я заберу с собой…','Поднимаю бокал за…','Спасибо, что ты был(а) рядом, когда…','В следующем году давай…'],
+ occ:{nye:'Новый год',xmas:'Рождество (25 декабря)',epi:'Рождество'},
+ fr:{xmas:['На Рождество я дарю тебе…','Больше всего я благодарен(на) тебе за…','Помню то Рождество, когда…','Если бы я мог(ла), я бы подарил(а) тебе…'],
+     nye:['В новом году я желаю тебе…','В этом году я обещаю…','Из этого года я заберу с собой…','Поднимаю бокал за…','Спасибо, что ты был(а) рядом, когда…','В следующем году давай…'],
      epi:['Если бы я мог(ла) подарить тебе что угодно, это было бы…','Желаю тебе…','Помню, как…','Спасибо за…'],
      any:['Помню, как…','Спасибо за…','Больше всего я восхищаюсь в тебе тем, что…','Желаю тебе…','Надеюсь, что…']},
  samples:[['Марта','Из этого года я заберу с собой вечер, когда мы заблудились и ужинали на заправке. За то, чтобы чаще теряться!'],['Папа','В этом году обещаю звонить тебе чаще. И я никогда не говорил тебе, что храню все твои школьные сочинения.'],['Иван','Спасибо, что выслушал меня в марте и не говорил, что мне делать.']]
@@ -411,7 +417,7 @@ const isoLocal=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const openTime=iso=>{const [y,m,d]=iso.split('-').map(Number);return new Date(y,m-1,d).getTime()};
 const isOpen=iso=>now()>=openTime(iso);
 function proxima(m,d){const x=new Date(now());let y=x.getFullYear();if(new Date(y,m-1,d)<=new Date(x.getFullYear(),x.getMonth(),x.getDate()))y++;return y+'-'+pad(m)+'-'+pad(d)}
-function ocasiones(){const o=[{k:'nye',id:proxima(12,31)}];if(t.occ.epi)o.push({k:'epi',id:L==='ru'?proxima(1,7):proxima(1,6)});return o}
+function ocasiones(){const o=[{k:'nye',id:proxima(12,31)}];const xm=proxima(12,25);if(L!=='ru'&&(openTime(xm)-now())<120*864e5)o.push({k:'xmas',id:xm});if(t.occ.epi&&L!=='en')o.push({k:'epi',id:L==='ru'?proxima(1,7):proxima(1,6)});return o}
 function fecha(iso){const [y,m,d]=iso.split('-').map(Number);const o={day:'numeric',month:'long'};const cy=new Date(now()).getFullYear();if(y!==cy&&!(m===1&&y===cy+1))o.year='numeric';return new Date(y,m-1,d).toLocaleDateString(L,o)}
 const cuando=b=>t.on(fecha(b.open))+(b.occ==='any'&&b.ev?' ('+b.ev+')':'');
 function faltan(iso){const x=new Date(now());const hoy=new Date(x.getFullYear(),x.getMonth(),x.getDate()).getTime();const n=Math.round((openTime(iso)-hoy)/864e5);return n<=0?t.openNow:t.left(n)}
@@ -579,7 +585,7 @@ function viewWrite(id,b){
         <label class="l">${t.start}</label>
         <p class="sub" style="margin:0 0 6px"><b>${t.vidaL}.</b> ${t.vidaH}</p>
         <div class="chips frases">${t.vida.map(f=>`<button type="button">${esc(f)}</button>`).join('')}</div>
-        <p class="sub" style="margin:12px 0 6px">${b.occ!=='any'?t.occ[b.occ]:esc(b.ev)}</p>
+        <p class="sub" style="margin:12px 0 6px">${b.occ!=='any'?(t.occ[b.occ]||''):esc(b.ev)}</p>
         <div class="chips frases" id="frases">${frases.map(f=>`<button type="button">${esc(f)}</button>`).join('')}</div>
         <label class="l" for="w-text">${t.letter} <span class="count" id="w-count">0/${MAX}</span></label>
         <textarea id="w-text" maxlength="${MAX}" placeholder="${esc(t.wph(b.name))}"></textarea>
