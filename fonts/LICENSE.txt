@@ -1,0 +1,5 @@
+Fuentes incluidas (copias locales de Google Fonts), todas bajo SIL Open Font License 1.1:
+- Fraunces — Copyright The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+- Caveat — Copyright The Caveat Project Authors (https://github.com/googlefonts/caveat)
+- Public Sans — Copyright The Public Sans Project Authors (https://github.com/uswds/public-sans)
+Licencia: https://openfontlicense.org

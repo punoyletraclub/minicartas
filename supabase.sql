@@ -73,6 +73,8 @@ begin
     v_id := public._rand(6, 'abcdefghjkmnpqrstuvwxyz23456789');
     exit when not exists (select 1 from public.boxes where id = v_id);
   end loop;
+  -- Limpieza: los cordeles (y sus cartas) se borran 90 días después de su fecha de apertura.
+  delete from public.boxes where open_date < current_date - 90;
   v_code := public._rand(8, 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789');
   insert into public.boxes(id, name, open_date, tz, occ, ev, lang, code_hash)
   values (v_id, btrim(p_name), p_open, v_tz, coalesce(p_occ,'any'), btrim(coalesce(p_ev,'')), coalesce(p_lang,'es'),

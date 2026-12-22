@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mini cartas de Puño y Letra</title>
 <meta name="claude:search" content="Mini aplicación de escritura en seis idiomas: cada persona crea su cordel y lo comparte, y sus amigos le cuelgan mini cartas de hasta 400 caracteres que solo se abren en la fecha elegida: Nochevieja (por defecto), Reyes o una fecha propia como un cumpleaños. Se elige papel, tinta y lacre, y hay frases para empezar, como gracias, perdón, algo que nunca te he contado o te quiero, o deseos según la ocasión, como deseos y promesas de año nuevo. Estética de papel y letra manuscrita, como un tendedero de cartas o una cápsula del tiempo. Versión de demostración que guarda en el navegador.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Caveat:wght@500;700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4eee2,#16140f);--card:light-dark(#fffdf8,#221f18);--ink:light-dark(#17140f,#f3ecdf);--mute:light-dark(#615a4d,#b8af9f);--acc:light-dark(#1d3fd8,#93a6ff);--accInk:light-dark(#fff,#0d1030);--line:light-dark(#d8cdb8,#3b352a);--string:light-dark(#8a6f4a,#9c8664);--danger:light-dark(#a32020,#ff8a80)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -90,6 +89,7 @@ textarea{font-family:Caveat,cursive;font-size:26px;line-height:1.25;min-height:1
 .share{border:1.5px dashed var(--acc);border-radius:16px;padding:14px 16px;margin-top:14px}
 .share p{margin:0 0 6px}
 .hand{font-family:Caveat,cursive;font-size:26px;line-height:1.2}
+.foot{text-align:center;padding:34px 16px 40px;font-size:14px}.foot a{color:inherit;opacity:.7}
 </style>
 </head>
 <body>
@@ -98,12 +98,13 @@ textarea{font-family:Caveat,cursive;font-size:26px;line-height:1.25;min-height:1
 <div class="tr"><span class="demo" id="demo"></span><select id="lang"></select></div>
 </header>
 <main id="app"><p>…</p></main>
+<footer class="foot"><a id="privl" href="privacidad.html"></a></footer>
 <script>
 {
 const T={
 es:{
  eLocked:'Demasiados intentos. Espera una hora y vuelve a probar.',eNet:'No hay conexión con el servidor. Inténtalo de nuevo en un momento.',eFull:'Este cordel ya está lleno.',eSlow:'Demasiadas cartas seguidas: espera un minuto.',
- lang:'Español',tag:'Palabras dichas en vida para alguien que te importa.',vidaL:'Palabras en vida',vida:['Gracias por…','Perdón por…','Hay algo que nunca te he contado…','Te quiero porque…'],vidaH:'No hace falta decirlas todas: elige la que tengas pendiente.',vidaD:'Escritura Vital es también esto: decir hoy lo que importa, mientras la otra persona puede escucharlo.',demo:'Mini cartas · versión de demostración',
+ lang:'Español',keep:'Guarda las que quieras conservar (una captura vale): las cartas se borran solas 90 días después de la fecha de apertura.',priv:'Privacidad',tag:'Palabras dichas en vida para alguien que te importa.',vidaL:'Palabras en vida',vida:['Gracias por…','Perdón por…','Hay algo que nunca te he contado…','Te quiero porque…'],vidaH:'No hace falta decirlas todas: elige la que tengas pendiente.',vidaD:'Escritura Vital es también esto: decir hoy lo que importa, mientras la otra persona puede escucharlo.',demo:'Mini cartas · versión de demostración',
  h1:'Mini cartas de puño y letra',lead:'Crea tu cordel, compártelo y deja que tu gente te cuelgue mini cartas. Nadie puede leerlas hasta el día que elijas: ni siquiera tú.',
  create:'Crear mi cordel',yours:'Tus cordeles:',how:'Cómo funciona',
  steps:[['Creas tu cordel','Pones tu nombre y eliges cuándo se abren: Nochevieja, Reyes o la fecha que tú quieras, como tu cumpleaños.'],['Lo compartes','Subes el enlace a tus estados: «Cuélgame una mini carta».'],['Te escriben','Unas líneas, como mucho 400 caracteres. Eligen papel, tinta y lacre.'],['Las abres el día','Con tu código secreto, desde cualquier teléfono.']],
@@ -141,7 +142,7 @@ es:{
 },
 en:{
  eLocked:'Too many attempts. Wait an hour and try again.',eNet:'Can’t reach the server. Try again in a moment.',eFull:'This line is full.',eSlow:'Too many letters in a row: wait a minute.',
- lang:'English',tag:'Words said in life, for someone who matters to you.',vidaL:'Things worth saying now',vida:['Thank you for…','I’m sorry for…','There’s something I’ve never told you…','I love you because…'],vidaH:'You don’t have to say them all: pick the one still pending.',vidaD:'Life writing is also this: saying what matters today, while the other person can still hear it.',demo:'Little letters · demo version',
+ lang:'English',keep:'Keep the ones you want (a screenshot will do): letters are deleted automatically 90 days after the opening date.',priv:'Privacy',tag:'Words worth saying while there’s time, for someone who matters to you.',vidaL:'Things worth saying now',vida:['Thank you for…','I’m sorry for…','There’s something I’ve never told you…','I love you because…'],vidaH:'You don’t have to say them all: pick the one still pending.',vidaD:'Life writing is also this: saying what matters today, while the other person can still hear it.',demo:'Little letters · demo version',
  h1:'Little handwritten letters',lead:'Make your letter line, share it, and let your people hang little letters on it. Nobody can read them until the day you choose, not even you.',
  create:'Make my letter line',yours:'Your lines:',how:'How it works',
  steps:[['You make your line','Add your name and choose when the letters open: New Year’s Eve or any date you like, such as your birthday.'],['You share it','Post the link to your stories: “Hang a little letter on my line”.'],['They write to you','A few lines, 400 characters at most. They choose paper, ink and wax seal.'],['You open them on the day','With your secret code, from any phone.']],
@@ -178,11 +179,11 @@ en:{
 },
 fr:{
  eLocked:'Trop de tentatives. Attends une heure et réessaie.',eNet:'Impossible de joindre le serveur. Réessaie dans un instant.',eFull:'Ce fil est complet.',eSlow:'Trop de lettres d’affilée : attends une minute.',
- lang:'Français',tag:'Des mots dits de son vivant, pour quelqu’un qui compte.',vidaL:'Ce qu’il faut dire tant qu’il est temps',vida:['Merci pour…','Pardon pour…','Il y a une chose que je ne t’ai jamais dite…','Je t’aime parce que…'],vidaH:'Pas besoin de tout dire : choisis celle qui reste en suspens.',vidaD:'L’écriture de vie, c’est aussi ça : dire aujourd’hui ce qui compte, tant que l’autre peut l’entendre.',demo:'Mini-lettres · version de démonstration',
+ lang:'Français',keep:'Garde celles que tu veux conserver (une capture suffit) : les lettres s’effacent automatiquement 90 jours après la date d’ouverture.',priv:'Confidentialité',tag:'Des mots dits à temps, pour quelqu’un qui compte.',vidaL:'Ce qu’il faut dire tant qu’il est temps',vida:['Merci pour…','Pardon pour…','Il y a une chose que je ne t’ai jamais dite…','Je t’aime parce que…'],vidaH:'Inutile de toutes les dire : choisis celle qui est encore en suspens.',vidaD:'L’écriture de vie, c’est aussi ça : dire aujourd’hui ce qui compte, tant que l’autre peut l’entendre.',demo:'Mini-lettres · version de démonstration',
  h1:'Mini-lettres écrites à la main',lead:'Crée ton fil, partage-le et laisse tes proches y accrocher des mini-lettres. Personne ne peut les lire avant le jour que tu choisis, pas même toi.',
  create:'Créer mon fil',yours:'Tes fils :',how:'Comment ça marche',
  steps:[['Tu crées ton fil','Tu mets ton prénom et tu choisis quand les lettres s’ouvrent : la Saint-Sylvestre, l’Épiphanie ou la date de ton choix, comme ton anniversaire.'],['Tu le partages','Tu publies le lien dans tes stories : « Accroche-moi une mini-lettre ».'],['On t’écrit','Quelques lignes, 400 caractères maximum. On choisit le papier, l’encre et le sceau de cire.'],['Tu les ouvres le jour J','Avec ton code secret, depuis n’importe quel téléphone.']],
- cT:'Ton fil',cSub:'Tes amis verront combien de lettres tu as, mais toi seul pourras les lire, et seulement à partir du jour choisi.',
+ cT:'Ton fil',cSub:'Tes amis verront combien de lettres tu as, mais elles ne pourront être lues que par toi, et seulement à partir du jour choisi.',
  name:'Ton prénom',nameph:'Comme tes proches t’appellent',when:'Quand s’ouvrent-elles ?',other:'Une autre date',otherSub:'Anniversaire, fête…',
  date:'Date d’ouverture',ev:'Que fêtes-tu ce jour-là ?',opt:'facultatif',evph:'Mon anniversaire, mon mariage, un an sans fumer…',
  eName:'Écris ton prénom.',eDate:'Choisis la date d’ouverture.',eMax:'Choisis une date dans les deux prochaines années.',ePast:'Cette date est passée : choisis-en une autre.',
@@ -190,7 +191,7 @@ fr:{
  access:'Code d’accès',secret:'Secret : ne le partage avec personne.',linkL:'Lien de ton fil. Celui-ci, tu le partages :',
  cpCode:'Copier mon code',cpLink:'Copier le lien à partager',cpCodeOk:'Code copié. Garde-le dans un endroit privé.',cpLinkOk:'Lien copié : colle-le dans ta story.',cpFail:'Impossible de copier : sélectionne-le et copie-le à la main.',
  tip:'Astuce : fais une capture de cet écran et garde-la dans tes photos. Ne la publie pas en story.',done:'C’est noté, voir mon fil',
- share:(w,l)=>`Accroche-moi une mini-lettre sur mon fil, je l’ouvre ${w}. ${l}`,
+ share:(w,l)=>`Accroche-moi une mini-lettre sur mon fil, je l’ouvrirai ${w}. ${l}`,
  noBox:'Ce fil n’existe pas',noBoxSub:'Vérifie le lien ou crée le tien.',
  boxT:n=>`Le fil de ${n}`,empty:'Pas encore de lettres. Accroche la première.',
  count:n=>n===1?'1 mini-lettre accrochée':`${n} mini-lettres accrochées`,openNow:'Elles peuvent être ouvertes.',opensOn:w=>`Elles s’ouvrent ${w}.`,left:n=>n===1?'Plus qu’un jour.':`Encore ${n} jours.`,
@@ -205,7 +206,7 @@ fr:{
  donBtn:'Faire un don',notNow:'Pas maintenant',donDemo:'Démonstration : ton lien de don ira ici.',next:'Et si on t’écrivait à toi ?',viewBack:n=>`Retour au fil de ${n}`,
  oT:n=>`Ouvrir le fil de ${n}`,oSub:'Écris ton code d’accès.',oWait:w=>`Rappel : les lettres s’ouvrent ${w}.`,openBtn:'Ouvrir',
  eNo:'Ce fil n’existe pas.',eCode:'Ce code d’accès n’est pas correct.',eNotYet:w=>`Pas encore : tes lettres s’ouvrent ${w}.`,
- lT:n=>`Tes mini-lettres, ${n}`,lN:n=>n===1?'Une personne t’a écrit.':`${n} personnes t’ont écrit.`,noL:'Personne n’a accroché de lettre cette fois. La prochaine, plus.',backBox:'Retour au fil',
+ lT:n=>`Tes mini-lettres, ${n}`,lN:n=>n===1?'Une personne t’a écrit.':`${n} personnes t’ont écrit.`,noL:'Personne n’a accroché de lettre cette fois. Ce sera pour la prochaine.',backBox:'Retour au fil',
  dNote:'Démonstration. Tout est enregistré uniquement dans ce navigateur.',dSim:d=>`On fait comme si on était le ${d}.`,dSample:'Ajouter 3 lettres d’exemple',dGuest:'Voir en invité',dDate:'Faire comme si c’était le jour J',dReal:'Revenir à la vraie date',dReset:'Tout effacer',
  on:d=>'le '+d,
  occ:{nye:'Saint-Sylvestre',epi:'Épiphanie'},
@@ -216,34 +217,34 @@ fr:{
 },
 de:{
  eLocked:'Zu viele Versuche. Warte eine Stunde und versuch es erneut.',eNet:'Der Server ist nicht erreichbar. Versuch es gleich noch einmal.',eFull:'Diese Leine ist voll.',eSlow:'Zu viele Briefe hintereinander: Warte eine Minute.',
- lang:'Deutsch',tag:'Worte, zu Lebzeiten gesagt, für jemanden, der dir wichtig ist.',vidaL:'Worte, solange es geht',vida:['Danke für…','Es tut mir leid, dass…','Es gibt etwas, das ich dir nie erzählt habe…','Ich hab dich lieb, weil…'],vidaH:'Du musst nicht alles sagen: Wähl das, was noch offen ist.',vidaD:'Auch das ist biografisches Schreiben: heute sagen, was zählt, solange der andere es noch hören kann.',demo:'Kleine Briefe · Demoversion',
+ lang:'Deutsch',keep:'Bewahre auf, was du behalten möchtest (ein Screenshot reicht): Die Briefe werden 90 Tage nach dem Öffnungsdatum automatisch gelöscht.',priv:'Datenschutz',tag:'Worte zur rechten Zeit, für jemanden, der dir wichtig ist.',vidaL:'Worte, solange es geht',vida:['Danke für…','Es tut mir leid, dass…','Es gibt etwas, das ich dir nie erzählt habe…','Ich hab dich lieb, weil…'],vidaH:'Du musst nicht alle sagen: Nimm den Satz, der bei dir noch offen ist.',vidaD:'Auch das ist biografisches Schreiben: heute sagen, was zählt, solange der andere es noch hören kann.',demo:'Kleine Briefe · Demoversion',
  h1:'Kleine Briefe, von Hand geschrieben',lead:'Erstelle deine Briefleine, teile sie und lass deine Leute kleine Briefe daran hängen. Niemand kann sie vor dem Tag lesen, den du wählst, nicht einmal du.',
  create:'Meine Briefleine erstellen',yours:'Deine Leinen:',how:'So funktioniert’s',
- steps:[['Du erstellst deine Leine','Du gibst deinen Namen ein und wählst, wann die Briefe aufgehen: Silvester, Heilige Drei Könige oder ein Datum deiner Wahl, zum Beispiel dein Geburtstag.'],['Du teilst sie','Du postest den Link in deinem Status: „Häng mir einen kleinen Brief an die Leine“.'],['Sie schreiben dir','Ein paar Zeilen, höchstens 400 Zeichen. Sie wählen Papier, Tinte und Siegel.'],['Du öffnest sie am Tag','Mit deinem geheimen Code, von jedem Handy aus.']],
+ steps:[['Du erstellst deine Leine','Du gibst deinen Namen ein und wählst, wann die Briefe geöffnet werden: Silvester, Heilige Drei Könige oder ein Datum deiner Wahl, zum Beispiel dein Geburtstag.'],['Du teilst sie','Du postest den Link in deiner Story: „Häng mir einen kleinen Brief an die Leine“.'],['Sie schreiben dir','Ein paar Zeilen, höchstens 400 Zeichen. Sie wählen Papier, Tinte und Siegel.'],['Du öffnest sie am Tag','Mit deinem geheimen Code, von jedem Handy aus.']],
  cT:'Deine Briefleine',cSub:'Deine Freunde sehen, wie viele Briefe du hast, aber nur du kannst sie lesen, und erst ab dem Tag, den du wählst.',
- name:'Dein Name',nameph:'Wie deine Leute dich nennen',when:'Wann gehen sie auf?',other:'Anderes Datum',otherSub:'Geburtstag, Jahrestag…',
+ name:'Dein Name',nameph:'Wie deine Leute dich nennen',when:'Wann werden sie geöffnet?',other:'Anderes Datum',otherSub:'Geburtstag, Jahrestag…',
  date:'Öffnungsdatum',ev:'Was feierst du an diesem Tag?',opt:'optional',evph:'Mein Geburtstag, meine Hochzeit, ein Jahr rauchfrei…',
  eName:'Schreib deinen Namen.',eDate:'Wähle das Öffnungsdatum.',eMax:'Wähle ein Datum innerhalb der nächsten zwei Jahre.',ePast:'Dieses Datum ist vorbei: Wähle ein anderes.',
  codesT:'Bewahre deinen Zugangscode auf',codesSub:'Damit öffnest du deine Briefe am gewählten Tag, von jedem Handy aus. Wenn du ihn verlierst, <b>gibt es keine Möglichkeit, ihn wiederherzustellen</b>.',
  access:'Zugangscode',secret:'Geheim: Teile ihn mit niemandem.',linkL:'Link zu deiner Leine. Den darfst du teilen:',
- cpCode:'Meinen Code kopieren',cpLink:'Link zum Teilen kopieren',cpCodeOk:'Code kopiert. Bewahre ihn privat auf.',cpLinkOk:'Link kopiert: Füge ihn in deinen Status ein.',cpFail:'Kopieren nicht möglich: Markiere ihn und kopiere ihn von Hand.',
- tip:'Tipp: Mach einen Screenshot von diesem Bildschirm und speichere ihn in deinen Fotos. Poste ihn nicht im Status.',done:'Gespeichert, zu meiner Leine',
+ cpCode:'Meinen Code kopieren',cpLink:'Link zum Teilen kopieren',cpCodeOk:'Code kopiert. Bewahre ihn privat auf.',cpLinkOk:'Link kopiert: Füge ihn in deine Story ein.',cpFail:'Kopieren nicht möglich: Markiere ihn und kopiere ihn von Hand.',
+ tip:'Tipp: Mach einen Screenshot von diesem Bildschirm und speichere ihn in deinen Fotos. Poste ihn nicht in deiner Story.',done:'Gespeichert, zu meiner Leine',
  share:(w,l)=>`Häng mir einen kleinen Brief an meine Leine, ich öffne ihn ${w}. ${l}`,
  noBox:'Diese Leine gibt es nicht',noBoxSub:'Prüfe den Link oder erstelle deine eigene.',
  boxT:n=>`Die Briefleine von ${n}`,empty:'Noch keine Briefe. Häng den ersten auf.',
- count:n=>n===1?'1 kleiner Brief hängt':`${n} kleine Briefe hängen`,openNow:'Sie können jetzt geöffnet werden.',opensOn:w=>`Sie gehen ${w} auf.`,left:n=>n===1?'Noch ein Tag.':`Noch ${n} Tage.`,
+ count:n=>n===1?'1 kleiner Brief hängt':`${n} kleine Briefe hängen`,openNow:'Sie können jetzt geöffnet werden.',opensOn:w=>`Sie werden ${w} geöffnet.`,left:n=>n===1?'Noch ein Tag.':`Noch ${n} Tage.`,
  write:'Einen kleinen Brief schreiben',openMine:'Meine Briefe öffnen',isMine:'Das ist meine Leine: öffnen',shareBtn:'Link zum Teilen kopieren',yoursToo:'Erstelle deine eigene',
  mineN:n=>n===1?'Du hast hier einen Brief aufgehängt (gestrichelter Rand).':`Du hast hier ${n} Briefe aufgehängt (gestrichelter Rand).`,unhang:'Meinen Brief abnehmen',
  wT:n=>`Ein kleiner Brief für ${n}`,wSub:(n,w)=>`Ein paar Zeilen reichen. Nur ${n} wird ihn lesen, ${w}.`,
  paper:'Papier',ink:'Tinte',seal:'Siegel',start:'Zum Anfangen, wenn du magst',letter:'Dein kleiner Brief',wph:n=>`Was du ${n} sagen möchtest`,sign:'Unterschrift',signph:'Dein Name',
- eShort:'Schreib wenigstens ein paar Worte.',eSign:'Unterschreib deinen Brief.',hang:'An die Leine hängen',back:'Zurück',preview:w=>`So sieht er ${w} aus`,to:n=>`Für ${n}:`,
+ eShort:'Schreib wenigstens ein paar Worte.',eSign:'Unterschreib deinen Brief.',hang:'An die Leine hängen',back:'Zurück',preview:w=>`So wird er ${w} aussehen`,to:n=>`Für ${n}:`,
  papers:['Creme','Kraft','Liniert','Kariert','Altrosa','Nacht'],inks:['Blau','Schwarz','Sepia','Grün','Weinrot','Weiß'],seals:['Rot','Gold','Blau','Grün','Pflaume','Schwarz'],
  hung:'Aufgehängt!',thT:n=>`Dein kleiner Brief hängt an der Leine von ${n}`,thSub:w=>`Er wird ${w} gelesen.`,
  donQ:'Hat es dir gefallen?',donTxt:'Ich mache diese App ohne Werbung und schreibe über biografisches Schreiben: das eigene Leben in eigenen Worten erzählen. Wenn du mich unterstützen möchtest, kannst du mir einen Kaffee spendieren.',
  donBtn:'Spenden',notNow:'Jetzt nicht',donDemo:'Demo: Hier kommt dein Spendenlink hin.',next:'Und wenn man dir schreibt?',viewBack:n=>`Zurück zur Leine von ${n}`,
- oT:n=>`Die Leine von ${n} öffnen`,oSub:'Gib deinen Zugangscode ein.',oWait:w=>`Denk dran: Die Briefe gehen ${w} auf.`,openBtn:'Öffnen',
- eNo:'Diese Leine gibt es nicht.',eCode:'Dieser Zugangscode stimmt nicht.',eNotYet:w=>`Noch nicht: Deine Briefe gehen ${w} auf.`,
- lT:n=>`Deine kleinen Briefe, ${n}`,lN:n=>n===1?'Eine Person hat dir geschrieben.':`${n} Personen haben dir geschrieben.`,noL:'Diesmal hat niemand einen Brief aufgehängt. Nächstes Mal mehr.',backBox:'Zurück zur Leine',
+ oT:n=>`Die Leine von ${n} öffnen`,oSub:'Gib deinen Zugangscode ein.',oWait:w=>`Denk dran: Die Briefe werden ${w} geöffnet.`,openBtn:'Öffnen',
+ eNo:'Diese Leine gibt es nicht.',eCode:'Dieser Zugangscode stimmt nicht.',eNotYet:w=>`Noch nicht: Deine Briefe werden ${w} geöffnet.`,
+ lT:n=>`Deine kleinen Briefe, ${n}`,lN:n=>n===1?'Eine Person hat dir geschrieben.':`${n} Personen haben dir geschrieben.`,noL:'Diesmal hat niemand einen Brief aufgehängt. Vielleicht beim nächsten Mal.',backBox:'Zurück zur Leine',
  dNote:'Demo. Alles wird nur in diesem Browser gespeichert.',dSim:d=>`Wir tun so, als wäre der ${d}.`,dSample:'3 Beispielbriefe hinzufügen',dGuest:'Als Gast ansehen',dDate:'So tun, als wäre der Tag da',dReal:'Zurück zum echten Datum',dReset:'Alles löschen',
  on:d=>'am '+d,
  occ:{nye:'Silvester',epi:'Heilige Drei Könige'},
@@ -254,7 +255,7 @@ de:{
 },
 it:{
  eLocked:'Troppi tentativi. Aspetta un’ora e riprova.',eNet:'Impossibile raggiungere il server. Riprova tra un momento.',eFull:'Questo filo è pieno.',eSlow:'Troppe lettere di seguito: aspetta un minuto.',
- lang:'Italiano',tag:'Parole dette in vita per qualcuno che ti sta a cuore.',vidaL:'Parole da dire finché si può',vida:['Grazie per…','Scusa per…','C’è una cosa che non ti ho mai detto…','Ti voglio bene perché…'],vidaH:'Non serve dirle tutte: scegli quella che hai ancora in sospeso.',vidaD:'La scrittura autobiografica è anche questo: dire oggi ciò che conta, finché l’altra persona può ascoltarlo.',demo:'Mini lettere · versione dimostrativa',
+ lang:'Italiano',keep:'Conserva quelle che vuoi tenere (basta uno screenshot): le lettere si cancellano da sole 90 giorni dopo la data di apertura.',priv:'Privacy',tag:'Parole dette in tempo, per qualcuno che ti sta a cuore.',vidaL:'Parole da dire finché si può',vida:['Grazie per…','Scusa per…','C’è una cosa che non ti ho mai detto…','Ti voglio bene perché…'],vidaH:'Non serve dirle tutte: scegli quella che hai ancora in sospeso.',vidaD:'La scrittura autobiografica è anche questo: dire oggi ciò che conta, finché l’altra persona può ascoltarlo.',demo:'Mini lettere · versione dimostrativa',
  h1:'Mini lettere scritte a mano',lead:'Crea il tuo filo, condividilo e lascia che le persone care ci appendano mini lettere. Nessuno può leggerle prima del giorno che scegli, nemmeno tu.',
  create:'Crea il mio filo',yours:'I tuoi fili:',how:'Come funziona',
  steps:[['Crei il tuo filo','Scrivi il tuo nome e scegli quando si aprono le lettere: San Silvestro, l’Epifania o la data che vuoi, come il tuo compleanno.'],['Lo condividi','Pubblichi il link nelle tue storie: «Appendimi una mini lettera».'],['Ti scrivono','Poche righe, al massimo 400 caratteri. Scelgono carta, inchiostro e sigillo di ceralacca.'],['Le apri quel giorno','Con il tuo codice segreto, da qualsiasi telefono.']],
@@ -271,7 +272,7 @@ it:{
  boxT:n=>`Il filo di ${n}`,empty:'Ancora nessuna lettera. Appendi la prima.',
  count:n=>n===1?'1 mini lettera appesa':`${n} mini lettere appese`,openNow:'Si possono già aprire.',opensOn:w=>`Si aprono ${w}.`,left:n=>n===1?'Manca un giorno.':`Mancano ${n} giorni.`,
  write:'Scrivi una mini lettera',openMine:'Apri le mie lettere',isMine:'È il mio filo: apri',shareBtn:'Copia il link da condividere',yoursToo:'Crea il tuo',
- mineN:n=>n===1?'Hai appeso una lettera qui (bordo tratteggiato).':`Hai appeso ${n} lettere qui (bordo tratteggiato).`,unhang:'Togli la mia lettera',
+ mineN:n=>n===1?'Hai appeso una lettera qui (bordo tratteggiato).':`Hai appeso ${n} lettere qui (bordo tratteggiato).`,unhang:'Stacca la mia lettera',
  wT:n=>`Una mini lettera per ${n}`,wSub:(n,w)=>`Bastano poche righe. Solo ${n} la leggerà, ${w}.`,
  paper:'Carta',ink:'Inchiostro',seal:'Ceralacca',start:'Per cominciare, se vuoi',letter:'La tua mini lettera',wph:n=>`Quello che vuoi dire a ${n}`,sign:'Firma',signph:'Il tuo nome',
  eShort:'Scrivi almeno qualche parola.',eSign:'Firma la tua lettera.',hang:'Appendi al filo',back:'Indietro',preview:w=>`Ecco come sarà ${w}`,to:n=>`Per ${n}:`,
@@ -281,18 +282,18 @@ it:{
  donBtn:'Fai una donazione',notNow:'Non ora',donDemo:'Dimostrazione: qui andrà il tuo link per le donazioni.',next:'E se scrivessero a te?',viewBack:n=>`Torna al filo di ${n}`,
  oT:n=>`Apri il filo di ${n}`,oSub:'Scrivi il tuo codice di accesso.',oWait:w=>`Ricorda: le lettere si aprono ${w}.`,openBtn:'Apri',
  eNo:'Questo filo non esiste.',eCode:'Il codice di accesso non è corretto.',eNotYet:w=>`Non ancora: le tue lettere si aprono ${w}.`,
- lT:n=>`Le tue mini lettere, ${n}`,lN:n=>n===1?'Una persona ti ha scritto.':`${n} persone ti hanno scritto.`,noL:'Questa volta nessuno ha appeso una lettera. La prossima, di più.',backBox:'Torna al filo',
+ lT:n=>`Le tue mini lettere, ${n}`,lN:n=>n===1?'Una persona ti ha scritto.':`${n} persone ti hanno scritto.`,noL:'Questa volta nessuno ha appeso una lettera. Sarà per la prossima.',backBox:'Torna al filo',
  dNote:'Dimostrazione. Tutto viene salvato solo in questo browser.',dSim:d=>`Facciamo finta che sia il ${d}.`,dSample:'Aggiungi 3 lettere di esempio',dGuest:'Guarda come ospite',dDate:'Fai finta che sia il giorno',dReal:'Torna alla data reale',dReset:'Cancella tutto',
  on:d=>'il '+d,
  occ:{nye:'San Silvestro',epi:'Epifania'},
- fr:{nye:['Per l’anno che inizia ti auguro…','Quest’anno ti prometto…','Di quest’anno mi tengo…','Brindo a…','Grazie per esserci stato quando…','L’anno prossimo voglio che facciamo…'],
+ fr:{nye:['Per l’anno che inizia ti auguro…','Quest’anno ti prometto…','Di quest’anno porto con me…','Brindo a…','Grazie perché c’eri quando…','L’anno prossimo vorrei che noi…'],
      epi:['Se potessi portarti un regalo sarebbe…','Ti auguro…','Mi ricordo di quando…','Grazie per…'],
      any:['Mi ricordo di quando…','Grazie per…','Quello che ammiro di più in te è…','Ti auguro…','Spero che…']},
- samples:[['Marta','Di quest’anno mi tengo la sera in cui ci siamo persi e abbiamo cenato in un autogrill. Brindo a perderci più spesso.'],['Papà','Quest’anno ti prometto di chiamarti più spesso. E non ti ho mai detto che conservo tutti i tuoi temi di scuola.'],['Luca','Grazie per avermi ascoltato a marzo senza dirmi cosa dovevo fare.']]
+ samples:[['Marta','Di quest’anno porto con me la sera in cui ci siamo persi e abbiamo cenato in un autogrill. Brindo a perderci più spesso.'],['Papà','Quest’anno ti prometto di chiamarti più spesso. E non ti ho mai detto che conservo tutti i tuoi temi di scuola.'],['Luca','Grazie per avermi ascoltato a marzo senza dirmi cosa dovevo fare.']]
 },
 ru:{
  eLocked:'Слишком много попыток. Подожди час и попробуй снова.',eNet:'Нет связи с сервером. Попробуй ещё раз через минуту.',eFull:'Эта верёвочка уже заполнена.',eSlow:'Слишком много писем подряд: подожди минуту.',
- lang:'Русский',tag:'Слова, сказанные при жизни, для того, кто тебе дорог.',vidaL:'Слова, пока не поздно',vida:['Спасибо за…','Прости меня за…','Есть кое-что, о чём я тебе никогда не рассказывал(а)…','Я люблю тебя, потому что…'],vidaH:'Не обязательно говорить всё: выбери то, что ещё не сказано.',vidaD:'Биографическое письмо — это ещё и умение сказать важное сегодня, пока другой человек может это услышать.',demo:'Мини-письма · демоверсия',
+ lang:'Русский',keep:'Сохрани те, что хочешь оставить (хватит скриншота): письма удаляются автоматически через 90 дней после даты открытия.',priv:'Конфиденциальность',tag:'Важные слова — вовремя, для того, кто тебе дорог.',vidaL:'Слова, пока не поздно',vida:['Спасибо за…','Прости меня за…','Есть кое-что, о чём я тебе никогда не рассказывал(а)…','Я люблю тебя, потому что…'],vidaH:'Не обязательно говорить всё: выбери то, что ещё не сказано.',vidaD:'Биографическое письмо — это ещё и умение сказать важное сегодня, пока другой человек может это услышать.',demo:'Мини-письма · демоверсия',
  h1:'Мини-письма от руки',lead:'Создай свою верёвочку для писем, поделись ею, и пусть близкие вешают на неё мини-письма. Никто не сможет прочитать их до выбранного тобой дня — даже ты.',
  create:'Создать мою верёвочку',yours:'Твои верёвочки:',how:'Как это работает',
  steps:[['Ты создаёшь верёвочку','Пишешь своё имя и выбираешь, когда откроются письма: в Новый год, на Рождество или в любой другой день, например в день рождения.'],['Делишься ею','Публикуешь ссылку в сторис: «Повесь мне мини-письмо».'],['Тебе пишут','Несколько строк, не больше 400 символов. Можно выбрать бумагу, чернила и сургуч.'],['Открываешь в тот день','С помощью секретного кода, с любого телефона.']],
@@ -323,7 +324,7 @@ ru:{
  dNote:'Демо. Всё сохраняется только в этом браузере.',dSim:d=>`Представим, что сегодня ${d}.`,dSample:'Добавить 3 письма-примера',dGuest:'Посмотреть как гость',dDate:'Представить, что день настал',dReal:'Вернуться к реальной дате',dReset:'Удалить всё',
  on:d=>d,
  occ:{nye:'Новый год',epi:'Рождество'},
- fr:{nye:['В новом году я желаю тебе…','В этом году я обещаю…','Из этого года я заберу с собой…','Поднимаю бокал за…','Спасибо, что была/был рядом, когда…','В следующем году давай…'],
+ fr:{nye:['В новом году я желаю тебе…','В этом году я обещаю…','Из этого года я заберу с собой…','Поднимаю бокал за…','Спасибо, что ты был(а) рядом, когда…','В следующем году давай…'],
      epi:['Если бы я мог(ла) подарить тебе что угодно, это было бы…','Желаю тебе…','Помню, как…','Спасибо за…'],
      any:['Помню, как…','Спасибо за…','Больше всего я восхищаюсь в тебе тем, что…','Желаю тебе…','Надеюсь, что…']},
  samples:[['Марта','Из этого года я заберу с собой вечер, когда мы заблудились и ужинали на заправке. За то, чтобы чаще теряться!'],['Папа','В этом году обещаю звонить тебе чаще. И я никогда не говорил тебе, что храню все твои школьные сочинения.'],['Иван','Спасибо, что выслушал меня в марте и не говорил, что мне делать.']]
@@ -362,7 +363,7 @@ let t=T[L];
 const sel=$('#lang');
 sel.innerHTML=LANGS.map(k=>`<option value="${k}"${k===L?' selected':''}>${T[k].lang}</option>`).join('');
 sel.onchange=()=>{L=sel.value;t=T[L];mem.lang=L;save();applyLang();route()};
-function applyLang(){document.documentElement.lang=L;$('#demo').textContent=REMOTE?'':t.demo;sel.setAttribute('aria-label',{es:'Idioma',en:'Language',fr:'Langue',de:'Sprache',it:'Lingua',ru:'Язык'}[L])}
+function applyLang(){document.documentElement.lang=L;$('#demo').textContent=REMOTE?'':t.demo;$('#privl').textContent=t.priv;$('#privl').href='privacidad.html#'+L;sel.setAttribute('aria-label',{es:'Idioma',en:'Language',fr:'Langue',de:'Sprache',it:'Lingua',ru:'Язык'}[L])}
 applyLang();
 
 const rid=(n,abc)=>{const a=new Uint32Array(n);crypto.getRandomValues(a);return [...a].map(x=>abc[x%abc.length]).join('')};
@@ -655,6 +656,7 @@ function viewOpen(id,b){
     app.innerHTML=`
     <section class="hero"><h1>${esc(t.lT(b.name))}</h1><p>${n?t.lN(n):t.noL}</p></section>
     <div class="letters">${r.letters.map(l=>`<article class="letter p-${esc(l.paper)}" style="color:${esc(l.ink)}"><p class="to">${esc(t.to(b.name))}</p><p class="txt">${esc(l.text)}</p><p class="from">— ${esc(l.from)}</p></article>`).join('')}</div>
+    ${n?`<p class="sub" style="margin-top:22px">${t.keep}</p>`:''}
     <div class="row" style="margin-top:26px"><button class="btn line" id="back2" type="button">${t.backBox}</button></div>`;
     $('#back2').onclick=()=>viewBox(id);
   };
