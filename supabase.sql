@@ -30,6 +30,10 @@ create table if not exists public.boxes (
 alter table public.boxes drop constraint if exists boxes_occ_check;
 alter table public.boxes add constraint boxes_occ_check check (occ in ('nye','epi','xmas','any'));
 
+-- Cordeles de Nochevieja creados con la fecha antigua (31 dic): pasan al 1 de enero.
+update public.boxes set open_date = open_date + 1
+  where occ = 'nye' and extract(month from open_date) = 12 and extract(day from open_date) = 31;
+
 create table if not exists public.letters (
   id          uuid primary key default gen_random_uuid(),
   box_id      text not null references public.boxes(id) on delete cascade,
@@ -70,6 +74,10 @@ begin
   exception when others then
     v_tz := 'Europe/Madrid'; v_today := (now() at time zone v_tz)::date;
   end;
+  -- Nochevieja se abre tras las campanadas: a las 00:00 del 1 de enero.
+  if p_occ = 'nye' and extract(month from p_open) = 12 and extract(day from p_open) = 31 then
+    p_open := p_open + 1;
+  end if;
   if p_open is null or p_open <= v_today or p_open > v_today + 731 then
     raise exception 'bad_date' using errcode = 'P0001';
   end if;
