@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mini cartas de Puño y Letra</title>
 <meta name="claude:search" content="Mini aplicación de escritura en seis idiomas: cada persona crea su cordel y lo comparte, y sus amigos le cuelgan mini cartas de hasta 400 caracteres que solo se abren en la fecha elegida: Nochevieja (por defecto), Reyes o una fecha propia como un cumpleaños. Se elige papel, tinta y lacre, y hay frases para empezar, como gracias, perdón, algo que nunca te he contado o te quiero, o deseos según la ocasión, como deseos y promesas de año nuevo. Estética de papel y letra manuscrita, como un tendedero de cartas o una cápsula del tiempo. Versión de demostración que guarda en el navegador.">
+<meta name="description" content="Crea tu cordel y deja que tu gente te cuelgue mini cartas. Solo tú las leerás, el día que elijas.">
+<meta property="og:title" content="Mini cartas de Puño y Letra">
+<meta property="og:description" content="Cuélgame una mini carta 💌 Palabras vivas para alguien que te importa.">
+<meta property="og:image" content="https://punoyletraclub.github.io/minicartas/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://punoyletraclub.github.io/minicartas/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4eee2,#16140f);--card:light-dark(#fffdf8,#221f18);--ink:light-dark(#17140f,#f3ecdf);--mute:light-dark(#615a4d,#b8af9f);--acc:light-dark(#1d3fd8,#93a6ff);--accInk:light-dark(#fff,#0d1030);--line:light-dark(#d8cdb8,#3b352a);--string:light-dark(#8a6f4a,#9c8664);--danger:light-dark(#a32020,#ff8a80)}
@@ -104,7 +112,7 @@ textarea{font-family:Caveat,cursive;font-size:26px;line-height:1.25;min-height:1
 const T={
 es:{
  eLocked:'Demasiados intentos. Espera una hora y vuelve a probar.',eNet:'No hay conexión con el servidor. Inténtalo de nuevo en un momento.',eFull:'Este cordel ya está lleno.',eSlow:'Demasiadas cartas seguidas: espera un minuto.',
- lang:'Español',nyeW:'en Nochevieja, a medianoche',mid:'a medianoche',keep:'Guarda las que quieras conservar (una captura vale): las cartas se borran solas 90 días después de la fecha de apertura.',priv:'Privacidad',tag:'Palabras vivas para alguien que te importa.',vidaL:'Palabras en vida',vida:['Gracias por…','Perdón por…','Hay algo que nunca te he contado…','Te quiero porque…'],vidaH:'No hace falta decirlas todas: elige la que tengas pendiente.',vidaD:'Escritura Vital es también esto: decir hoy lo que importa, mientras la otra persona puede escucharlo.',demo:'Mini cartas · versión de demostración',
+ lang:'Español',shareN:'Compartir mi cordel',shareApp:'Compartir la app',appTxt:'Mini cartas de Puño y Letra 💌 Crea tu cordel y deja que tu gente te cuelgue mini cartas. Solo tú las leerás, el día que elijas.',cpAppOk:'Enlace de la app copiado.',nyeW:'en Nochevieja, a medianoche',mid:'a medianoche',keep:'Guarda las que quieras conservar (una captura vale): las cartas se borran solas 90 días después de la fecha de apertura.',priv:'Privacidad',tag:'Palabras vivas para alguien que te importa.',vidaL:'Palabras en vida',vida:['Gracias por…','Perdón por…','Hay algo que nunca te he contado…','Te quiero porque…'],vidaH:'No hace falta decirlas todas: elige la que tengas pendiente.',vidaD:'Escritura Vital es también esto: decir hoy lo que importa, mientras la otra persona puede escucharlo.',demo:'Mini cartas · versión de demostración',
  h1:'Mini cartas de puño y letra',lead:'Crea tu cordel, compártelo y deja que tu gente te cuelgue mini cartas. Solo tú las leerás, el día que elijas.',
  create:'Crear mi cordel',yours:'Tus cordeles:',how:'Cómo funciona',
  steps:[['Creas tu cordel','Pones tu nombre y eliges cuándo se abren: Navidad, Nochevieja, Reyes o la fecha que tú quieras, como tu cumpleaños.'],['Lo compartes','Subes el enlace a tus estados: «Cuélgame una mini carta».'],['Te escriben','Unas líneas, como mucho 400 caracteres. Eligen papel, tinta y lacre.'],['Las abres el día','Con tu código secreto, desde cualquier teléfono.']],
@@ -143,7 +151,7 @@ es:{
 },
 en:{
  eLocked:'Too many attempts. Wait an hour and try again.',eNet:'Can’t reach the server. Try again in a moment.',eFull:'This line is full.',eSlow:'Too many letters in a row: wait a minute.',
- lang:'English',nyeW:'on New Year’s Eve, at midnight',mid:'at midnight',keep:'Keep the ones you want (a screenshot will do): letters are deleted automatically 90 days after the opening date.',priv:'Privacy',tag:'Living words, for someone who matters to you.',vidaL:'Things worth saying now',vida:['Thank you for…','I’m sorry for…','There’s something I’ve never told you…','I love you because…'],vidaH:'You don’t have to say them all: pick the one still pending.',vidaD:'Life writing is also this: saying what matters today, while the other person can still hear it.',demo:'Little letters · demo version',
+ lang:'English',shareN:'Share my line',shareApp:'Share the app',appTxt:'Little letters by Puño y Letra 💌 Make your letter line and let your people hang little letters on it. Only you will read them, on the day you choose.',cpAppOk:'App link copied.',nyeW:'on New Year’s Eve, at midnight',mid:'at midnight',keep:'Keep the ones you want (a screenshot will do): letters are deleted automatically 90 days after the opening date.',priv:'Privacy',tag:'Living words, for someone who matters to you.',vidaL:'Things worth saying now',vida:['Thank you for…','I’m sorry for…','There’s something I’ve never told you…','I love you because…'],vidaH:'You don’t have to say them all: pick the one still pending.',vidaD:'Life writing is also this: saying what matters today, while the other person can still hear it.',demo:'Little letters · demo version',
  h1:'Little handwritten letters',lead:'Make your letter line, share it, and let your people hang little letters on it. Only you will read them, on the day you choose.',
  create:'Make my letter line',yours:'Your lines:',how:'How it works',
  steps:[['You make your line','Add your name and choose when the letters open: Christmas, New Year’s Eve or any date you like, such as your birthday.'],['You share it','Post the link to your stories: “Hang a little letter on my line”.'],['They write to you','A few lines, 400 characters at most. They choose paper, ink and wax seal.'],['You open them on the day','With your secret code, from any phone.']],
@@ -181,7 +189,7 @@ en:{
 },
 fr:{
  eLocked:'Trop de tentatives. Attends une heure et réessaie.',eNet:'Impossible de joindre le serveur. Réessaie dans un instant.',eFull:'Ce fil est complet.',eSlow:'Trop de lettres d’affilée : attends une minute.',
- lang:'Français',nyeW:'à la Saint-Sylvestre, à minuit',mid:'à minuit',keep:'Garde celles que tu veux conserver (une capture suffit) : les lettres s’effacent automatiquement 90 jours après la date d’ouverture.',priv:'Confidentialité',tag:'Des mots vivants, pour quelqu’un qui compte.',vidaL:'Ce qu’il faut dire tant qu’il est temps',vida:['Merci pour…','Pardon pour…','Il y a une chose que je ne t’ai jamais dite…','Je t’aime parce que…'],vidaH:'Inutile de toutes les dire : choisis celle qui est encore en suspens.',vidaD:'L’écriture de vie, c’est aussi ça : dire aujourd’hui ce qui compte, tant que l’autre peut l’entendre.',demo:'Mini-lettres · version de démonstration',
+ lang:'Français',shareN:'Partager mon fil',shareApp:'Partager l’appli',appTxt:'Mini-lettres de Puño y Letra 💌 Crée ton fil et laisse tes proches y accrocher des mini-lettres. Toi seul·e les liras, le jour que tu choisis.',cpAppOk:'Lien de l’appli copié.',nyeW:'à la Saint-Sylvestre, à minuit',mid:'à minuit',keep:'Garde celles que tu veux conserver (une capture suffit) : les lettres s’effacent automatiquement 90 jours après la date d’ouverture.',priv:'Confidentialité',tag:'Des mots vivants, pour quelqu’un qui compte.',vidaL:'Ce qu’il faut dire tant qu’il est temps',vida:['Merci pour…','Pardon pour…','Il y a une chose que je ne t’ai jamais dite…','Je t’aime parce que…'],vidaH:'Inutile de toutes les dire : choisis celle qui est encore en suspens.',vidaD:'L’écriture de vie, c’est aussi ça : dire aujourd’hui ce qui compte, tant que l’autre peut l’entendre.',demo:'Mini-lettres · version de démonstration',
  h1:'Mini-lettres écrites à la main',lead:'Crée ton fil, partage-le et laisse tes proches y accrocher des mini-lettres. Toi seul·e les liras, le jour que tu choisis.',
  create:'Créer mon fil',yours:'Tes fils :',how:'Comment ça marche',
  steps:[['Tu crées ton fil','Tu mets ton prénom et tu choisis quand les lettres s’ouvrent : Noël, la Saint-Sylvestre, l’Épiphanie ou la date de ton choix, comme ton anniversaire.'],['Tu le partages','Tu publies le lien dans tes stories : « Accroche-moi une mini-lettre ».'],['On t’écrit','Quelques lignes, 400 caractères maximum. On choisit le papier, l’encre et le sceau de cire.'],['Tu les ouvres le jour J','Avec ton code secret, depuis n’importe quel téléphone.']],
@@ -220,7 +228,7 @@ fr:{
 },
 de:{
  eLocked:'Zu viele Versuche. Warte eine Stunde und versuch es erneut.',eNet:'Der Server ist nicht erreichbar. Versuch es gleich noch einmal.',eFull:'Diese Leine ist voll.',eSlow:'Zu viele Briefe hintereinander: Warte eine Minute.',
- lang:'Deutsch',nyeW:'an Silvester um Mitternacht',mid:'um Mitternacht',keep:'Bewahre auf, was du behalten möchtest (ein Screenshot reicht): Die Briefe werden 90 Tage nach dem Öffnungsdatum automatisch gelöscht.',priv:'Datenschutz',tag:'Lebendige Worte für jemanden, der dir wichtig ist.',vidaL:'Worte, solange es geht',vida:['Danke für…','Es tut mir leid, dass…','Es gibt etwas, das ich dir nie erzählt habe…','Ich hab dich lieb, weil…'],vidaH:'Du musst nicht alle sagen: Nimm den Satz, der bei dir noch offen ist.',vidaD:'Auch das ist biografisches Schreiben: heute sagen, was zählt, solange der andere es noch hören kann.',demo:'Kleine Briefe · Demoversion',
+ lang:'Deutsch',shareN:'Meine Leine teilen',shareApp:'App teilen',appTxt:'Kleine Briefe von Puño y Letra 💌 Erstelle deine Briefleine und lass deine Leute kleine Briefe daran hängen. Nur du liest sie, an dem Tag, den du wählst.',cpAppOk:'App-Link kopiert.',nyeW:'an Silvester um Mitternacht',mid:'um Mitternacht',keep:'Bewahre auf, was du behalten möchtest (ein Screenshot reicht): Die Briefe werden 90 Tage nach dem Öffnungsdatum automatisch gelöscht.',priv:'Datenschutz',tag:'Lebendige Worte für jemanden, der dir wichtig ist.',vidaL:'Worte, solange es geht',vida:['Danke für…','Es tut mir leid, dass…','Es gibt etwas, das ich dir nie erzählt habe…','Ich hab dich lieb, weil…'],vidaH:'Du musst nicht alle sagen: Nimm den Satz, der bei dir noch offen ist.',vidaD:'Auch das ist biografisches Schreiben: heute sagen, was zählt, solange der andere es noch hören kann.',demo:'Kleine Briefe · Demoversion',
  h1:'Kleine Briefe, von Hand geschrieben',lead:'Erstelle deine Briefleine, teile sie und lass deine Leute kleine Briefe daran hängen. Nur du liest sie, an dem Tag, den du wählst.',
  create:'Meine Briefleine erstellen',yours:'Deine Leinen:',how:'So funktioniert’s',
  steps:[['Du erstellst deine Leine','Du gibst deinen Namen ein und wählst, wann die Briefe geöffnet werden: Weihnachten, Silvester, Heilige Drei Könige oder ein Datum deiner Wahl, zum Beispiel dein Geburtstag.'],['Du teilst sie','Du postest den Link in deiner Story: „Häng mir einen kleinen Brief an die Leine“.'],['Sie schreiben dir','Ein paar Zeilen, höchstens 400 Zeichen. Sie wählen Papier, Tinte und Siegel.'],['Du öffnest sie am Tag','Mit deinem geheimen Code, von jedem Handy aus.']],
@@ -259,7 +267,7 @@ de:{
 },
 it:{
  eLocked:'Troppi tentativi. Aspetta un’ora e riprova.',eNet:'Impossibile raggiungere il server. Riprova tra un momento.',eFull:'Questo filo è pieno.',eSlow:'Troppe lettere di seguito: aspetta un minuto.',
- lang:'Italiano',nyeW:'a San Silvestro, a mezzanotte',mid:'a mezzanotte',keep:'Conserva quelle che vuoi tenere (basta uno screenshot): le lettere si cancellano da sole 90 giorni dopo la data di apertura.',priv:'Privacy',tag:'Parole vive, per qualcuno che ti sta a cuore.',vidaL:'Parole da dire finché si può',vida:['Grazie per…','Scusa per…','C’è una cosa che non ti ho mai detto…','Ti voglio bene perché…'],vidaH:'Non serve dirle tutte: scegli quella che hai ancora in sospeso.',vidaD:'La scrittura autobiografica è anche questo: dire oggi ciò che conta, finché l’altra persona può ascoltarlo.',demo:'Mini lettere · versione dimostrativa',
+ lang:'Italiano',shareN:'Condividi il mio filo',shareApp:'Condividi l’app',appTxt:'Mini lettere di Puño y Letra 💌 Crea il tuo filo e lascia che le persone care ci appendano mini lettere. Solo tu le leggerai, il giorno che scegli.',cpAppOk:'Link dell’app copiato.',nyeW:'a San Silvestro, a mezzanotte',mid:'a mezzanotte',keep:'Conserva quelle che vuoi tenere (basta uno screenshot): le lettere si cancellano da sole 90 giorni dopo la data di apertura.',priv:'Privacy',tag:'Parole vive, per qualcuno che ti sta a cuore.',vidaL:'Parole da dire finché si può',vida:['Grazie per…','Scusa per…','C’è una cosa che non ti ho mai detto…','Ti voglio bene perché…'],vidaH:'Non serve dirle tutte: scegli quella che hai ancora in sospeso.',vidaD:'La scrittura autobiografica è anche questo: dire oggi ciò che conta, finché l’altra persona può ascoltarlo.',demo:'Mini lettere · versione dimostrativa',
  h1:'Mini lettere scritte a mano',lead:'Crea il tuo filo, condividilo e lascia che le persone care ci appendano mini lettere. Solo tu le leggerai, il giorno che scegli.',
  create:'Crea il mio filo',yours:'I tuoi fili:',how:'Come funziona',
  steps:[['Crei il tuo filo','Scrivi il tuo nome e scegli quando si aprono le lettere: Natale, San Silvestro, l’Epifania o la data che vuoi, come il tuo compleanno.'],['Lo condividi','Pubblichi il link nelle tue storie: «Appendimi una mini lettera».'],['Ti scrivono','Poche righe, al massimo 400 caratteri. Scelgono carta, inchiostro e sigillo di ceralacca.'],['Le apri quel giorno','Con il tuo codice segreto, da qualsiasi telefono.']],
@@ -298,7 +306,7 @@ it:{
 },
 ru:{
  eLocked:'Слишком много попыток. Подожди час и попробуй снова.',eNet:'Нет связи с сервером. Попробуй ещё раз через минуту.',eFull:'Эта верёвочка уже заполнена.',eSlow:'Слишком много писем подряд: подожди минуту.',
- lang:'Русский',nyeW:'в новогоднюю полночь',mid:'в полночь',keep:'Сохрани те, что хочешь оставить (хватит скриншота): письма удаляются автоматически через 90 дней после даты открытия.',priv:'Конфиденциальность',tag:'Живые слова — для того, кто тебе дорог.',vidaL:'Слова, пока не поздно',vida:['Спасибо за…','Прости меня за…','Есть кое-что, о чём я тебе никогда не рассказывал(а)…','Я люблю тебя, потому что…'],vidaH:'Не обязательно говорить всё: выбери то, что ещё не сказано.',vidaD:'Биографическое письмо — это ещё и умение сказать важное сегодня, пока другой человек может это услышать.',demo:'Мини-письма · демоверсия',
+ lang:'Русский',shareN:'Поделиться верёвочкой',shareApp:'Поделиться приложением',appTxt:'Мини-письма от Puño y Letra 💌 Создай свою верёвочку, и пусть близкие вешают на неё мини-письма. Прочтёшь их только ты — в выбранный тобой день.',cpAppOk:'Ссылка на приложение скопирована.',nyeW:'в новогоднюю полночь',mid:'в полночь',keep:'Сохрани те, что хочешь оставить (хватит скриншота): письма удаляются автоматически через 90 дней после даты открытия.',priv:'Конфиденциальность',tag:'Живые слова — для того, кто тебе дорог.',vidaL:'Слова, пока не поздно',vida:['Спасибо за…','Прости меня за…','Есть кое-что, о чём я тебе никогда не рассказывал(а)…','Я люблю тебя, потому что…'],vidaH:'Не обязательно говорить всё: выбери то, что ещё не сказано.',vidaD:'Биографическое письмо — это ещё и умение сказать важное сегодня, пока другой человек может это услышать.',demo:'Мини-письма · демоверсия',
  h1:'Мини-письма от руки',lead:'Создай свою верёвочку для писем, поделись ею, и пусть близкие вешают на неё мини-письма. Прочтёшь их только ты — в выбранный тобой день.',
  create:'Создать мою верёвочку',yours:'Твои верёвочки:',how:'Как это работает',
  steps:[['Ты создаёшь верёвочку','Пишешь своё имя и выбираешь, когда откроются письма: в Новый год, на Рождество или в любой другой день, например в день рождения.'],['Делишься ею','Публикуешь ссылку в сторис: «Повесь мне мини-письмо».'],['Тебе пишут','Несколько строк, не больше 400 символов. Можно выбрать бумагу, чернила и сургуч.'],['Открываешь в тот день','С помощью секретного кода, с любого телефона.']],
@@ -457,8 +465,10 @@ function viewHome(){
   ${cordel(fakeCards(innerWidth<600?4:6))}
   <div class="row" style="margin-top:10px">
     <button class="btn" id="crear" type="button">${t.create}</button>
+    <button class="btn ghost" id="shapp" type="button">${t.shareApp}</button>
     ${mis.length?'<span class="sub" style="margin:0">'+t.yours+' '+mis.map(id=>`<a href="#c-${id}">${esc((REMOTE?mem.info[id]:mem.boxes[id]).name)}</a>`).join(', ')+'</span>':''}
   </div>
+  <p class="note" id="sh-app" aria-live="polite"></p>
   <section class="panel" style="margin-top:34px">
     <h2>${t.how}</h2>
     <div class="opts" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-top:14px">
@@ -467,6 +477,7 @@ function viewHome(){
   </section>
   ${demoTools()}`;
   $('#crear').onclick=()=>go('crear');
+  $('#shapp').onclick=()=>share(t.appTxt,appLink(),t.cpAppOk,$('#sh-app'));
   bindDemo();
 }
 
@@ -512,6 +523,9 @@ function viewCreate(){
 }
 
 function boxLink(id){return location.origin+location.pathname+'#c-'+id}
+const CAN_SHARE=!!navigator.share&&matchMedia('(pointer:coarse)').matches;
+const appLink=()=>location.origin+location.pathname;
+async function share(text,url,okMsg,el){if(CAN_SHARE){try{await navigator.share({text,url});return}catch(e){if(e&&e.name==='AbortError')return}}copy(text+' '+url,okMsg,el)}
 async function copy(txt,okMsg,el){try{await navigator.clipboard.writeText(txt);el.textContent=okMsg}catch(e){el.textContent=t.cpFail}}
 function viewCodes(id,code,b){
   history.replaceState(null,'','#c-'+id);
@@ -529,14 +543,14 @@ function viewCodes(id,code,b){
     </div>
     <div class="row">
       <button class="btn" id="cp-code" type="button">${t.cpCode}</button>
-      <button class="btn line" id="cp-link" type="button">${t.cpLink}</button>
+      <button class="btn line" id="cp-link" type="button">${CAN_SHARE?t.shareN:t.cpLink}</button>
     </div>
     <p class="msg ok" id="cp-msg" role="status"></p>
     <p class="sub">${t.tip}</p>
     <button class="btn ghost" id="done" type="button">${t.done}</button>
   </section>`;
   $('#cp-code').onclick=()=>copy(code,t.cpCodeOk,$('#cp-msg'));
-  $('#cp-link').onclick=()=>copy(t.share(momento(b),boxLink(id)),t.cpLinkOk,$('#cp-msg'));
+  $('#cp-link').onclick=()=>share(t.share(momento(b),'').trim(),boxLink(id),t.cpLinkOk,$('#cp-msg'));
   $('#done').onclick=()=>route();
 }
 
@@ -554,7 +568,7 @@ async function viewBox(id){
     <div class="row">
       ${own?'':`<button class="btn" id="write" type="button">${t.write}</button>`}
       <button class="btn ${own?'':'ghost'}" id="openb" type="button">${own?t.openMine:t.isMine}</button>
-      ${own?`<button class="btn line" id="sharel" type="button">${t.shareBtn}</button>`:`<button class="btn ghost" id="crear" type="button">${t.yoursToo}</button>`}
+      ${own?`<button class="btn line" id="sharel" type="button">${CAN_SHARE?t.shareN:t.shareBtn}</button>`:`<button class="btn ghost" id="crear" type="button">${t.yoursToo}</button>`}
     </div>
     ${mias.length?`<p class="sub" style="margin-top:14px">${t.mineN(mias.length)} <button class="btn ghost" id="del" type="button">${t.unhang}</button></p>`:''}
     <p class="msg ok" id="sh-msg" role="status"></p>
@@ -563,7 +577,7 @@ async function viewBox(id){
   $('#write')&&($('#write').onclick=()=>viewWrite(id,b));
   $('#crear')&&($('#crear').onclick=()=>go('crear'));
   $('#openb').onclick=()=>viewOpen(id,b);
-  $('#sharel')&&($('#sharel').onclick=()=>copy(t.share(momento(b),boxLink(id)),t.cpLinkOk,$('#sh-msg')));
+  $('#sharel')&&($('#sharel').onclick=()=>share(t.share(momento(b),'').trim(),boxLink(id),t.cpLinkOk,$('#sh-msg')));
   $('#del')&&($('#del').onclick=async()=>{try{await store.remove(id,mias[mias.length-1].id)}catch(e){$('#sh-msg').textContent=t.eNet;return}viewBox(id)});
   bindDemo(id);
 }
@@ -632,6 +646,8 @@ function viewThanks(id,b){
     <div id="next" hidden>
       <p class="hand" style="margin:22px 0 6px">${t.next}</p>
       <div class="row" style="justify-content:center"><button class="btn" id="crear" type="button">${t.create}</button><button class="btn ghost" id="ver" type="button">${esc(t.viewBack(b.name))}</button></div>
+      <div class="row" style="justify-content:center;margin-top:6px"><button class="btn ghost" id="shapp" type="button">${t.shareApp}</button></div>
+      <p class="note" id="sh-app" aria-live="polite" style="text-align:center"></p>
     </div>
   </section>`;
   const next=()=>{$('#don').hidden=true;$('#next').hidden=false};
@@ -639,6 +655,7 @@ function viewThanks(id,b){
   const a=document.querySelector('#don a');if(a)a.addEventListener('click',()=>setTimeout(next,300));
   $('#crear').onclick=()=>go('crear');
   $('#ver').onclick=()=>viewBox(id);
+  $('#shapp').onclick=()=>share(t.appTxt,appLink(),t.cpAppOk,$('#sh-app'));
 }
 
 /* ---------- abrir ---------- */
